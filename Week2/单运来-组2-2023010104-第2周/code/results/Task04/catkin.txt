@@ -1,0 +1,71 @@
++ ls src/beginner_tutorials
+CMakeLists.txt
+package.xml
+scripts
+src
++ ls -l src/beginner_tutorials/scripts
+总用量 16
+-rwxrwxr-x 1 shanyunlai shanyunlai 407 Dec  6 15:38 draw_circle.py
+-rwxrwxr-x 1 shanyunlai shanyunlai 137 Dec  6 15:38 hello_ros.py
+-rwxrwxr-x 1 shanyunlai shanyunlai 284 Dec  6 15:38 listener.py
+-rwxrwxr-x 1 shanyunlai shanyunlai 417 Dec  6 15:38 talker.py
++ catkin_make -j2 -DPYTHON_EXECUTABLE=/usr/bin/python3
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using CATKIN_DEVEL_PREFIX: /tmp/week02-catkin.cL8l33/devel
+-- Using CMAKE_PREFIX_PATH: /opt/ros/noetic
+-- This workspace overlays: /opt/ros/noetic
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Found PY_em: /usr/lib/python3/dist-packages/em.py  
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /tmp/week02-catkin.cL8l33/build/test_results
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+-- Found Threads: TRUE  
+-- Using Python nosetests: /usr/bin/nosetests3
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 1 packages in topological order:
+-- ~~  - beginner_tutorials
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'beginner_tutorials'
+-- ==> add_subdirectory(beginner_tutorials)
+-- Installing devel-space wrapper /tmp/week02-catkin.cL8l33/src/beginner_tutorials/scripts/hello_ros.py to /tmp/week02-catkin.cL8l33/devel/lib/beginner_tutorials
+-- Installing devel-space wrapper /tmp/week02-catkin.cL8l33/src/beginner_tutorials/scripts/talker.py to /tmp/week02-catkin.cL8l33/devel/lib/beginner_tutorials
+-- Installing devel-space wrapper /tmp/week02-catkin.cL8l33/src/beginner_tutorials/scripts/listener.py to /tmp/week02-catkin.cL8l33/devel/lib/beginner_tutorials
+-- Installing devel-space wrapper /tmp/week02-catkin.cL8l33/src/beginner_tutorials/scripts/draw_circle.py to /tmp/week02-catkin.cL8l33/devel/lib/beginner_tutorials
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /tmp/week02-catkin.cL8l33/build
+Base path: /tmp/week02-catkin.cL8l33
+Source space: /tmp/week02-catkin.cL8l33/src
+Build space: /tmp/week02-catkin.cL8l33/build
+Devel space: /tmp/week02-catkin.cL8l33/devel
+Install space: /tmp/week02-catkin.cL8l33/install
+Creating symlink "/tmp/week02-catkin.cL8l33/src/CMakeLists.txt" pointing to "/opt/ros/noetic/share/catkin/cmake/toplevel.cmake"
+####
+#### Running command: "cmake /tmp/week02-catkin.cL8l33/src -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCATKIN_DEVEL_PREFIX=/tmp/week02-catkin.cL8l33/devel -DCMAKE_INSTALL_PREFIX=/tmp/week02-catkin.cL8l33/install -G Unix Makefiles" in "/tmp/week02-catkin.cL8l33/build"
+####
+####
+#### Running command: "make -j2" in "/tmp/week02-catkin.cL8l33/build"
+####

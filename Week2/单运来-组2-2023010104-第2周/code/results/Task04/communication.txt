@@ -1,0 +1,26 @@
+$ rosrun beginner_tutorials talker.py
+[INFO] [1796544494.837129]: hello world 1796544494.837
+[INFO] [1796544494.937602]: hello world 1796544494.937
+[INFO] [1796544495.037365]: hello world 1796544495.037
+[INFO] [1796544495.137352]: hello world 1796544495.137
+
+$ rosrun beginner_tutorials listener.py
+[INFO] [1796544494.941088]: I heard: [hello world 1796544494.937]
+[INFO] [1796544495.039157]: I heard: [hello world 1796544495.037]
+[INFO] [1796544495.139479]: I heard: [hello world 1796544495.137]
+[INFO] [1796544495.241557]: I heard: [hello world 1796544495.237]
+
+$ rostopic info /chatter
+Type: std_msgs/String
+
+Publishers: 
+ * /talker (http://127.0.0.1:33569/)
+
+Subscribers: 
+ * /listener_11659_1796544494715 (http://127.0.0.1:34919/)
+
+
+
+$ rostopic echo -n 1 /chatter
+data: "hello world 1796544497.037"
+---

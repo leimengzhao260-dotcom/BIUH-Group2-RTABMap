@@ -1,0 +1,2 @@
+$ rosrun beginner_tutorials hello_ros.py
+[INFO] [1796544493.802435]: Hello, ROS Noetic!

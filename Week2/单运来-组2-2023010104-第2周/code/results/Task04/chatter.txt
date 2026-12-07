@@ -1,0 +1,14 @@
+$ rostopic info /chatter
+Type: std_msgs/String
+
+Publishers: 
+ * /talker (http://127.0.0.1:33569/)
+
+Subscribers: 
+ * /listener_11659_1796544494715 (http://127.0.0.1:34919/)
+
+
+
+$ rostopic echo -n 1 /chatter
+data: "hello world 1796544497.037"
+---

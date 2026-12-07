@@ -1,0 +1,12 @@
++ ls src/beginner_tutorials
+CMakeLists.txt
+package.xml
+scripts
+src
++ ls -l src/beginner_tutorials/scripts
+总用量 16
+-rwxrwxr-x 1 shanyunlai shanyunlai 407 Dec  6 15:38 draw_circle.py
+-- +++ processing catkin package: 'beginner_tutorials'
+-- Configuring done
+-- Generating done
+#### Running command: "make -j2" in "/tmp/week02-catkin.cL8l33/build"

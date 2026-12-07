@@ -1,0 +1,36 @@
+... logging to /tmp/week02-multi-jafawkmk/log/92ec273a-f20c-11f1-8cd0-a98f8302e87f/roslaunch-syl-9131.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week02/Task06/src/multi_turtle.launch
+[1mstarted roslaunch server http://127.0.0.1:42613/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /sim1/
+    turtlesim (turtlesim/turtlesim_node)
+  /sim2/
+    turtlesim (turtlesim/turtlesim_node)
+
+auto-starting new master
+[1mprocess[master]: started with pid [9140][0m
+[1mROS_MASTER_URI=http://127.0.0.1:11423/[0m
+]2;/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week02/Task06/src/multi_turtle.launch http://127.0.0.1:11423/
+[1msetting /run_id to 92ec273a-f20c-11f1-8cd0-a98f8302e87f[0m
+[1mprocess[rosout-1]: started with pid [9151][0m
+started core service [/rosout]
+[1mprocess[sim1/turtlesim-2]: started with pid [9155][0m
+[1mprocess[sim2/turtlesim-3]: started with pid [9159][0m
+[sim2/turtlesim-3] killing on exit
+[sim1/turtlesim-2] killing on exit
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

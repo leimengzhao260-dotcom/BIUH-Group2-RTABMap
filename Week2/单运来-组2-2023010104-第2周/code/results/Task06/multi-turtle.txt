@@ -1,0 +1,111 @@
+$ roslaunch -p 11423 '/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week02/Task06/src/multi_turtle.launch'
+$ rostopic list
+/rosout
+/rosout_agg
+/sim1/turtle1/cmd_vel
+/sim1/turtle1/color_sensor
+/sim1/turtle1/pose
+/sim2/turtle1/cmd_vel
+/sim2/turtle1/color_sensor
+/sim2/turtle1/pose
+$ rostopic pub -r 5 /sim1/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 1.0}, angular: {z: 0.0}}'
+$ rostopic pub -r 5 /sim1/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 1.0}, angular: {z: 0.0}}'
+sim1: (5.544444561004639, 5.544444561004639) -> (8.360445022583008, 5.544444561004639), displacement=2.8160
+sim2: (5.544444561004639, 5.544444561004639) -> (5.544444561004639, 5.544444561004639), displacement=0.0000
+$ rostopic pub -r 5 /sim2/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 0.7}, angular: {z: 0.0}}'
+$ rostopic pub -r 5 /sim2/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 0.7}, angular: {z: 0.0}}'
+sim1: (8.360445022583008, 5.544444561004639) -> (8.360445022583008, 5.544444561004639), displacement=0.0000
+sim2: (5.544444561004639, 5.544444561004639) -> (7.504444599151611, 5.544444561004639), displacement=1.9600
+$ rosnode info /sim1/turtlesim
+--------------------------------------------------------------------------------
+Node [/sim1/turtlesim]
+Publications: 
+ * /rosout [rosgraph_msgs/Log]
+ * /sim1/turtle1/color_sensor [turtlesim/Color]
+ * /sim1/turtle1/pose [turtlesim/Pose]
+
+Subscriptions: 
+ * /sim1/turtle1/cmd_vel [geometry_msgs/Twist]
+
+Services: 
+ * /sim1/clear
+ * /sim1/kill
+ * /sim1/reset
+ * /sim1/spawn
+ * /sim1/turtle1/set_pen
+ * /sim1/turtle1/teleport_absolute
+ * /sim1/turtle1/teleport_relative
+ * /sim1/turtlesim/get_loggers
+ * /sim1/turtlesim/set_logger_level
+
+
+contacting node http://127.0.0.1:39853/ ...
+Pid: 9155
+Connections:
+ * topic: /rosout
+    * to: /rosout
+    * direction: outbound (37667 - 127.0.0.1:53262) [21]
+    * transport: TCPROS
+$ rosnode info /sim2/turtlesim
+--------------------------------------------------------------------------------
+Node [/sim2/turtlesim]
+Publications: 
+ * /rosout [rosgraph_msgs/Log]
+ * /sim2/turtle1/color_sensor [turtlesim/Color]
+ * /sim2/turtle1/pose [turtlesim/Pose]
+
+Subscriptions: 
+ * /sim2/turtle1/cmd_vel [geometry_msgs/Twist]
+
+Services: 
+ * /sim2/clear
+ * /sim2/kill
+ * /sim2/reset
+ * /sim2/spawn
+ * /sim2/turtle1/set_pen
+ * /sim2/turtle1/teleport_absolute
+ * /sim2/turtle1/teleport_relative
+ * /sim2/turtlesim/get_loggers
+ * /sim2/turtlesim/set_logger_level
+
+
+contacting node http://127.0.0.1:40983/ ...
+Pid: 9159
+Connections:
+ * topic: /rosout
+    * to: /rosout
+    * direction: outbound (44065 - 127.0.0.1:49592) [24]
+    * transport: TCPROS
+$ /usr/bin/python3 Week02/Task06/src/rqt_views.py rqt_plot /sim1/turtle1/cmd_vel/linear/x
+$ /usr/bin/python3 Week02/Task06/src/rqt_views.py rqt_graph
+$ rostopic pub -r 5 /sim2/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 0.45}, angular: {z: 0.65}}'
+$ rostopic pub -r 5 /sim1/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 0.25}, angular: {z: 0.8}}'
+$ rostopic info /sim1/turtle1/cmd_vel
+Type: geometry_msgs/Twist
+
+Publishers: 
+ * /rostopic_9393_1796627138865 (http://127.0.0.1:36831/)
+
+Subscribers: 
+ * /sim1/turtlesim (http://127.0.0.1:39853/)
+ * /rqt_gui_py_node_9329 (http://127.0.0.1:40759/)
+$ rostopic info /sim2/turtle1/cmd_vel
+Type: geometry_msgs/Twist
+
+Publishers: 
+ * /rostopic_9331_1796627136321 (http://127.0.0.1:46869/)
+
+Subscribers: 
+ * /sim2/turtlesim (http://127.0.0.1:40983/)
+$ rostopic echo -n 1 /sim1/turtle1/cmd_vel/linear/x
+0.25
+---
+$ rostopic pub -r 5 /sim1/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 0.85}, angular: {z: 0.8}}'
+$ rostopic echo -n 1 /sim1/turtle1/cmd_vel/linear/x
+0.85
+---
+$ rostopic pub -r 5 /sim1/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 0.4}, angular: {z: 0.8}}'
+$ rostopic echo -n 1 /sim1/turtle1/cmd_vel/linear/x
+0.4
+---
+Both independent controls and all three plotted command values verified.

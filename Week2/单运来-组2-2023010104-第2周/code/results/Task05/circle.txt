@@ -1,0 +1,13 @@
+$ rosservice call /reset
+
+$ rosrun beginner_tutorials draw_circle.py
+$ rostopic echo -n 1 /turtle1/cmd_vel
+linear: 
+  x: 1.0
+  y: 0.0
+  z: 0.0
+angular: 
+  x: 0.0
+  y: 0.0
+  z: 1.0
+---

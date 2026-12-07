@@ -1,0 +1,35 @@
+$ rostopic list
+/rosout
+/rosout_agg
+/turtle1/cmd_vel
+/turtle1/color_sensor
+/turtle1/pose
+
+$ rostopic info /turtle1/cmd_vel
+Type: geometry_msgs/Twist
+
+Publishers: 
+ * /teleop_turtle (http://127.0.0.1:41413/)
+
+Subscribers: 
+ * /turtlesim (http://127.0.0.1:39173/)
+
+
+
+$ rostopic echo -n 1 /turtle1/pose (before)
+x: 8.805925369262695
+y: 6.5321269035339355
+theta: 0.5120000243186951
+linear_velocity: 0.0
+angular_velocity: 0.0
+---
+
+$ rostopic pub -r 2 /turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 1.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}'
+
+$ rostopic echo -n 1 /turtle1/pose (after)
+x: 11.088889122009277
+y: 8.00581169128418
+theta: 0.5120000243186951
+linear_velocity: 0.0
+angular_velocity: 0.0
+---

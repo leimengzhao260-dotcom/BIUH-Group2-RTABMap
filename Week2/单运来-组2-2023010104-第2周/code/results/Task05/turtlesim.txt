@@ -1,0 +1,32 @@
+[WARN] [1796544523.638677741]: Oh no! I hit the wall! (Clamping from [x=11.093441, y=3.271208])
+[WARN] [1796544523.654038142]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.263369])
+[WARN] [1796544523.670401169]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.255530])
+[WARN] [1796544523.685900656]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.247691])
+[WARN] [1796544523.702357035]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.239853])
+[WARN] [1796544523.718776110]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.232014])
+[WARN] [1796544523.734137966]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.224175])
+[WARN] [1796544523.750473159]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.216336])
+[WARN] [1796544523.766838782]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.208498])
+[WARN] [1796544523.782344783]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.200659])
+[WARN] [1796544523.798817706]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.192820])
+[WARN] [1796544523.814422221]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.184981])
+[WARN] [1796544523.829983797]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.177143])
+[WARN] [1796544523.846491443]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.169304])
+[WARN] [1796544523.862012205]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.161465])
+[WARN] [1796544523.878406767]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.153626])
+[WARN] [1796544523.894829335]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.145788])
+[WARN] [1796544523.910238980]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.137949])
+[WARN] [1796544523.926655874]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.130110])
+[WARN] [1796544523.942028595]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.122271])
+[WARN] [1796544523.958536958]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.114433])
+[WARN] [1796544523.973979633]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.106594])
+[WARN] [1796544523.990357155]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.098755])
+[WARN] [1796544524.006871213]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.090916])
+[WARN] [1796544524.022569663]: Oh no! I hit the wall! (Clamping from [x=11.102837, y=3.083078])
+[INFO] [1796544511.339717725]: Starting turtlesim with node name /turtlesim
+[INFO] [1796544511.341683646]: Spawning turtle [turtle1] at x=[5.544445], y=[5.544445], theta=[0.000000]
+[INFO] [1796544526.006340338]: Resetting turtlesim.
+[INFO] [1796544526.015375057]: Spawning turtle [turtle1] at x=[5.544445], y=[5.544445], theta=[0.000000]
+Error in XmlRpcClient::writeRequest: write error (拒绝连接).
+Error in XmlRpcClient::writeRequest: write error (拒绝连接).
+Error in XmlRpcClient::writeRequest: write error (拒绝连接).

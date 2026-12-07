@@ -1,0 +1,188 @@
+$ roscore -p 11424
+... logging to /tmp/week02-video-czknvkcq/log/83d04c30-f212-11f1-8cd0-a98f8302e87f/roslaunch-syl-14946.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;roscore
+[1mstarted roslaunch server http://127.0.0.1:32965/[0m
+ros_comm version 1.17.4
+
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+
+auto-starting new master
+[1mprocess[master]: started with pid [14954][0m
+[1mROS_MASTER_URI=http://127.0.0.1:11424/[0m
+]2;roscore http://127.0.0.1:11424/
+[1msetting /run_id to 83d04c30-f212-11f1-8cd0-a98f8302e87f[0m
+$ rosrun turtlesim turtlesim_node
+[1mprocess[rosout-1]: started with pid [14965][0m
+started core service [/rosout]
+cannot contact [/turtlesim]: unknown node
+$ rosnode info /turtlesim 
+ --------------------------------------------------------------------------------
+Node [/turtlesim]
+Publications: None
+
+Subscriptions: None
+
+Services: None
+
+
+$ rosnode info /turtlesim 
+ --------------------------------------------------------------------------------
+Node [/turtlesim]
+Publications: 
+ * /rosout [rosgraph_msgs/Log]
+ * /turtle1/color_sensor [turtlesim/Color]
+ * /turtle1/pose [turtlesim/Pose]
+
+Subscriptions: 
+ * /turtle1/cmd_vel [geometry_msgs/Twist]
+
+Services: 
+ * /clear
+ * /kill
+ * /reset
+ * /spawn
+ * /turtle1/set_pen
+ * /turtle1/teleport_absolute
+ * /turtle1/teleport_relative
+ * /turtlesim/get_loggers
+ * /turtlesim/set_logger_level
+
+
+contacting node http://127.0.0.1:46111/ ...
+Pid: 14966
+Connections:
+ * topic: /rosout
+    * to: /rosout
+    * direction: outbound (39199 - 127.0.0.1:36820) [26]
+    * transport: TCPROS
+
+
+$ rostopic pub -r 5 /turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 1.0}, angular: {z: 0.0}}'
+$ rosservice call /reset 
+ 
+
+$ /usr/bin/python3 '/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week2/单运来-组2-2023010104-第2周/code/ros/beginner_tutorials/scripts/draw_circle.py'
+$ roslaunch -p 11424 '/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week2/单运来-组2-2023010104-第2周/code/ros/beginner_tutorials/launch/multi_turtle.launch'
+cannot contact [/sim1/turtlesim]: unknown node
+... logging to /tmp/week02-video-czknvkcq/log/83d04c30-f212-11f1-8cd0-a98f8302e87f/roslaunch-syl-15091.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week2/单运来-组2-2023010104-第2周/code/ros/beginner_tutorials/launch/multi_turtle.launch
+$ rosnode info /sim1/turtlesim 
+ --------------------------------------------------------------------------------
+Node [/sim1/turtlesim]
+Publications: None
+
+Subscriptions: None
+
+Services: None
+
+
+[1mstarted roslaunch server http://127.0.0.1:42971/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /sim1/
+    turtlesim (turtlesim/turtlesim_node)
+  /sim2/
+    turtlesim (turtlesim/turtlesim_node)
+
+[1mROS_MASTER_URI=http://127.0.0.1:11424/[0m
+]2;/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week2/单运来-组2-2023010104-第2周/code/ros/beginner_tutorials/launch/multi_turtle.launch http://127.0.0.1:11424/
+[1mprocess[sim1/turtlesim-1]: started with pid [15109][0m
+[1mprocess[sim2/turtlesim-2]: started with pid [15110][0m
+$ rosnode info /sim1/turtlesim 
+ --------------------------------------------------------------------------------
+Node [/sim1/turtlesim]
+Publications: 
+ * /rosout [rosgraph_msgs/Log]
+ * /sim1/turtle1/color_sensor [turtlesim/Color]
+ * /sim1/turtle1/pose [turtlesim/Pose]
+
+Subscriptions: 
+ * /sim1/turtle1/cmd_vel [geometry_msgs/Twist]
+
+Services: 
+ * /sim1/clear
+ * /sim1/kill
+ * /sim1/reset
+ * /sim1/spawn
+ * /sim1/turtle1/set_pen
+ * /sim1/turtle1/teleport_absolute
+ * /sim1/turtle1/teleport_relative
+ * /sim1/turtlesim/get_loggers
+ * /sim1/turtlesim/set_logger_level
+
+
+contacting node http://127.0.0.1:38663/ ...
+Pid: 15109
+Connections:
+ * topic: /rosout
+    * to: /rosout
+    * direction: outbound (49327 - 127.0.0.1:56504) [26]
+    * transport: TCPROS
+
+
+$ rosnode info /sim2/turtlesim 
+ --------------------------------------------------------------------------------
+Node [/sim2/turtlesim]
+Publications: 
+ * /rosout [rosgraph_msgs/Log]
+ * /sim2/turtle1/color_sensor [turtlesim/Color]
+ * /sim2/turtle1/pose [turtlesim/Pose]
+
+Subscriptions: 
+ * /sim2/turtle1/cmd_vel [geometry_msgs/Twist]
+
+Services: 
+ * /sim2/clear
+ * /sim2/kill
+ * /sim2/reset
+ * /sim2/spawn
+ * /sim2/turtle1/set_pen
+ * /sim2/turtle1/teleport_absolute
+ * /sim2/turtle1/teleport_relative
+ * /sim2/turtlesim/get_loggers
+ * /sim2/turtlesim/set_logger_level
+
+
+contacting node http://127.0.0.1:40251/ ...
+Pid: 15110
+Connections:
+ * topic: /rosout
+    * to: /rosout
+    * direction: outbound (34979 - 127.0.0.1:60298) [26]
+    * transport: TCPROS
+
+
+$ rostopic pub -r 5 /sim1/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 1.0}, angular: {z: 0.0}}'
+$ rostopic pub -r 5 /sim2/turtle1/cmd_vel geometry_msgs/Twist '{linear: {x: 1.0}, angular: {z: 0.0}}'
+Both video files finalized; closing experimental ROS processes.
+[sim2/turtlesim-2] killing on exit
+[sim1/turtlesim-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

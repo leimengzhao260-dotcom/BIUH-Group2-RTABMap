@@ -1,0 +1,38 @@
+$ mkdir practice
+$ printf "first\nROS Noetic\n" > practice/notes.txt
+$ ls -l practice
+总用量 4
+-rw-rw-r-- 1 shanyunlai shanyunlai 17 Dec  6 16:05 notes.txt
+$ mv practice/notes.txt practice/moved.txt
+$ grep -rn ROS practice
+practice/moved.txt:2:ROS Noetic
+$ chmod 640 practice/moved.txt
+$ ls -l practice
+总用量 4
+-rw-r----- 1 shanyunlai shanyunlai 17 Dec  6 16:05 moved.txt
+$ rm practice/moved.txt
+$ ls -la practice
+总用量 8
+drwxrwxr-x 2 shanyunlai shanyunlai 4096 Dec  6 16:05 .
+drwx------ 3 shanyunlai shanyunlai 4096 Dec  6 16:05 ..
+$ ps -p 16 -o pid\,stat\,args
+    PID STAT COMMAND
+     16 S    sleep 25
+$ kill 16
+$ ps -p 16 -o pid,stat,args
+    PID STAT COMMAND
+
+$ dpkg -l | grep -E "^ii  vim[[:space:]]"
+ii  vim                                         2:8.1.2269-1ubuntu5.32               amd64        Vi IMproved - enhanced vi editor
+$ apt-get -s install vim
+注意：这只是一次模拟！
+　　　apt-get 需要 root 特权进行实际的执行。
+　　　同时请记住此时并未锁定，所以请勿完全相信当前的情况！
+正在读取软件包列表...
+正在分析软件包的依赖关系树...
+正在读取状态信息...
+vim 已经是最新版 (2:8.1.2269-1ubuntu5.32)。
+下列软件包是自动安装的并且现在不需要了：
+  python3-rosdistro
+使用'apt autoremove'来卸载它(它们)。
+升级了 0 个软件包，新安装了 0 个软件包，要卸载 0 个软件包，有 83 个软件包未被升级。
