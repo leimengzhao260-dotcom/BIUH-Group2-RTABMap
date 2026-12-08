@@ -1,0 +1,3 @@
+Hello Linux
+Learning Python
+Linux is useful
