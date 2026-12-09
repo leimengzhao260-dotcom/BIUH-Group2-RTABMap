@@ -1,3 +1,5 @@
+**GitHub 作业目录：** [本人 Week 2 作业目录](https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week2/%E7%BD%97%E5%87%AF%E6%81%A9_%E7%BB%842_2025020041_week2)
+
 # Week 2 实习学习笔记：Linux、Python 与 ROS Noetic
 
 ## 一、本周任务（Weekly Tasks）
