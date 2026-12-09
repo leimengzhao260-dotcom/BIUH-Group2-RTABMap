@@ -1,0 +1,10 @@
+code/catkin_ws/build/
+code/catkin_ws/devel/
+code/catkin_ws/install/
+code/catkin_ws/.catkin_workspace
+code/catkin_ws/src/CMakeLists.txt
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+*.log
