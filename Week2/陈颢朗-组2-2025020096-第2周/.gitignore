@@ -1,0 +1,18 @@
+# Catkin generated files
+code/catkin_ws/build/
+code/catkin_ws/devel/
+code/catkin_ws/install/
+code/catkin_ws/.catkin_workspace
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE configuration
+.vscode/
+
+# System files
+.DS_Store
+
+# Logs
+*.logcode/catkin_ws/src/CMakeLists.txt
