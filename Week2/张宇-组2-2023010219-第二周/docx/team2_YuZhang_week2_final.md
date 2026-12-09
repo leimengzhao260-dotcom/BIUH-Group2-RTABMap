@@ -1,5 +1,6 @@
+**GitHub 作业目录：** [本人 Week 2 作业目录](https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week2/%E5%BC%A0%E5%AE%87-%E7%BB%842-2023010219-%E7%AC%AC%E4%BA%8C%E5%91%A8)
+
 # ROS 入门实验报告（Week 2）
-**仓库**:![1](https://github.com/bweser/bweser)
 ## 基本信息
 
 | 项目 | 内容 |
