@@ -1,3 +1,5 @@
+**GitHub 作业目录：** [本人 Week 2 作业目录](https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week2/%E7%94%B0%E4%BD%B3%E7%9D%BF-%E7%BB%842-2025010007-%E7%AC%AC2%E5%91%A8)
+
 # Week2 实验报告
 
 ## 1. 实验任务
