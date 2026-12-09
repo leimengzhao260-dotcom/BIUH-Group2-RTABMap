@@ -1,8 +1,7 @@
 # Week2 实验报告
 ## 作业链接
 
-[个人 Week2 实验成果目录](https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week2/%E9%99%88%E9%A2%A2%E6%9C%97-%E7%BB%842-2025020096-%E7%AC%AC2%E5%91%A8
-)
+[个人 Week2 实验成果目录](https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week2/%E9%99%88%E9%A2%A2%E6%9C%97-%E7%BB%842-2025020096-%E7%AC%AC2%E5%91%A8)
 
 ## 1. 本周任务
 
