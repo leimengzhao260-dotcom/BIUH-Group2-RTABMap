@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!-- week3_gazebo.launch：加载 week3.world 并把四轮车放进场景 -->
+<launch>
+  <arg name="world" default="$(find beginner_tutorials)/worlds/week3.world"/>
+  <arg name="x" default="0.0"/>
+  <arg name="y" default="0.0"/>
+  <arg name="z" default="0.15"/>
+
+  <!-- 用 world_name 重载我们自己保存的场景 -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world)"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="true"/>
+    <arg name="headless" value="false"/>
+    <arg name="debug" value="false"/>
+  </include>
+
+  <!-- 车模描述与生成 -->
+  <param name="robot_description"
+         command="cat $(find beginner_tutorials)/urdf/week3_car.urdf"/>
+
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model"
+        args="-urdf -model week3_car -x $(arg x) -y $(arg y) -z $(arg z) -param robot_description"
+        output="screen"/>
+
+  <!-- 车轮关节状态 -> TF（插件 publishWheelTF=false 时由它补全） -->
+  <node name="robot_state_publisher" pkg="robot_state_publisher"
+        type="robot_state_publisher" output="screen"/>
+</launch>

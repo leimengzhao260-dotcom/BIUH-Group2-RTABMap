@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!-- week3_tf.launch：任务 2 的 TF 树，一条命令启动 turtlesim、动态 TF 与静态 TF -->
+<launch>
+  <node name="turtlesim_node" pkg="turtlesim" type="turtlesim_node"/>
+  <node name="pose_to_tf" pkg="beginner_tutorials" type="pose_to_tf.py" output="screen"/>
+  <node name="static_sensor_tf" pkg="beginner_tutorials" type="static_sensor_tf.py" output="screen"/>
+</launch>
