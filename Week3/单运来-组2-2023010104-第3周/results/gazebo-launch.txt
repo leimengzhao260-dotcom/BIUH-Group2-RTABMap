@@ -1,0 +1,53 @@
+Excerpt of actual runtime output
+Full local log SHA-256: 60c9a70848e8f5a763cadac1e8607a09ff99eec6584fda2af0abde69a5d0e7d1
+
+... logging to /tmp/week3-ros-mj8f9rj2/log/0fa0c7ba-f855-11f1-a683-ff7fe4bbf6b4/roslaunch-syl-14286.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+
+started roslaunch server http://127.0.0.1:43621/
+
+SUMMARY
+========
+
+PARAMETERS
+ * /gazebo/enable_ros_network: True
+ * /robot_description: <?xml version="1....
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /use_sim_time: True
+
+NODES
+  /
+    gazebo (gazebo_ros/gzserver)
+    gazebo_gui (gazebo_ros/gzclient)
+    robot_state_publisher (robot_state_publisher/robot_state_publisher)
+    spawn_week3 (gazebo_ros/spawn_model)
+
+ROS_MASTER_URI=http://127.0.0.1:11431
+
+process[gazebo-1]: started with pid [14336]
+process[gazebo_gui-2]: started with pid [14340]
+process[spawn_week3-3]: started with pid [14345]
+process[robot_state_publisher-4]: started with pid [14347]
+[WARN] [1797317965.271234957]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[INFO] [1797317965.518219, 0.000000]: Loading model XML from ros parameter robot_description
+[INFO] [1797317965.520048, 0.000000]: Waiting for service /gazebo/spawn_urdf_model
+[INFO] [1797317965.822182, 0.065000]: Calling service /gazebo/spawn_urdf_model
+[INFO] [1797317966.016073, 0.177000]: Spawn status: SpawnModel: Successfully spawned entity
+[WARN] [1797317966.031533032, 0.177000000]: GazeboRosSkidSteerDrive Plugin (ns = //) missing <covariance_x>, defaults to 0.000100
+[WARN] [1797317966.031575223, 0.177000000]: GazeboRosSkidSteerDrive Plugin (ns = //) missing <covariance_y>, defaults to 0.000100
+[WARN] [1797317966.031586189, 0.177000000]: GazeboRosSkidSteerDrive Plugin (ns = //) missing <covariance_yaw>, defaults to 0.010000
+[spawn_week3-3] process has finished cleanly
+log file: /tmp/week3-ros-mj8f9rj2/log/0fa0c7ba-f855-11f1-a683-ff7fe4bbf6b4/spawn_week3-3*.log
+[gazebo_gui-2] killing on exit
+[robot_state_publisher-4] killing on exit
+[gazebo-1] killing on exit
+terminate called after throwing an instance of 'boost::wrapexcept<boost::lock_error>'
+  what():  boost: mutex lock failed in pthread_mutex_lock: Invalid argument
+Aborted (core dumped)
+[INFO] [1797317965.599701857]: Finished loading Gazebo ROS API Plugin.
+[INFO] [1797317965.600202926]: waitForService: Service [/gazebo_gui/set_physics_properties] has not been advertised, waiting...
+
+Repeated XML-RPC shutdown diagnostics omitted: 32234 lines.

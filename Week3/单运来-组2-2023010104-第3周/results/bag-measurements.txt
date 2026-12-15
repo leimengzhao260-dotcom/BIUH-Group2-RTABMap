@@ -1,0 +1,10 @@
+duration_s=23.531
+counts={'/cmd_vel': 173, '/odom': 942, '/tf': 942, '/tf_static': 1}
+odom_path_length_m=2.751
+initial_odom_xy=(-0.000, -0.001)
+final_odom_xy=(0.014, 0.932)
+heading_range_rad=[-0.009, 1.941]
+heading_span_rad=1.950
+positive_cmd=55, reverse_cmd=15, turn_cmd=28
+zero_cmd=75
+tf_edges=[('base_link', 'marker_link'), ('odom', 'base_link')]

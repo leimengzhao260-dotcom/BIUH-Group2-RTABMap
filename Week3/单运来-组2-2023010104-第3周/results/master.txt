@@ -1,0 +1,30 @@
+... logging to /tmp/week3-ros-d5ozdx9x/log/0eab06a8-f856-11f1-a683-ff7fe4bbf6b4/roslaunch-syl-15931.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;roscore
+[1mstarted roslaunch server http://127.0.0.1:39311/[0m
+ros_comm version 1.17.4
+
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+
+auto-starting new master
+[1mprocess[master]: started with pid [15939][0m
+[1mROS_MASTER_URI=http://127.0.0.1:11431/[0m
+]2;roscore http://127.0.0.1:11431/
+[1msetting /run_id to 0eab06a8-f856-11f1-a683-ff7fe4bbf6b4[0m
+[1mprocess[rosout-1]: started with pid [15949][0m
+started core service [/rosout]
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

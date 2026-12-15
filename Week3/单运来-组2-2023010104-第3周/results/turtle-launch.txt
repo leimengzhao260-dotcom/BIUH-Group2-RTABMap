@@ -1,0 +1,63 @@
+... logging to /tmp/week3-ros-o_r4xaxj/log/529ca098-f850-11f1-a683-ff7fe4bbf6b4/roslaunch-syl-12030.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week3/单运来-组2-2023010104-第3周/launch/turtle_tf.launch
+[1mstarted roslaunch server http://127.0.0.1:44819/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /use_sim_time: False
+
+NODES
+  /
+    pose_to_tf (beginner_tutorials/pose_to_tf.py)
+    sensor_frames (beginner_tutorials/sensor_frames.py)
+    turtlesim (turtlesim/turtlesim_node)
+
+[1mROS_MASTER_URI=http://127.0.0.1:11431[0m
+]2;/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week3/单运来-组2-2023010104-第3周/launch/turtle_tf.launch http://127.0.0.1:11431
+[1mprocess[turtlesim-1]: started with pid [12095][0m
+[1mprocess[pose_to_tf-2]: started with pid [12097][0m
+[1mprocess[sensor_frames-3]: started with pid [12098][0m
+[WARN] [1797315969.640135234]: Oh no! I hit the wall! (Clamping from [x=11.095490, y=2.844837])
+[WARN] [1797315969.656657416]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.828275])
+[WARN] [1797315969.672686850]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.811713])
+[WARN] [1797315969.688762302]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.795151])
+[WARN] [1797315969.704036497]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.778589])
+[WARN] [1797315969.720135965]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.762027])
+[WARN] [1797315969.736257865]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.745465])
+[WARN] [1797315969.752605700]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.728903])
+[WARN] [1797315969.768775328]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.712341])
+[WARN] [1797315969.784687996]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.695779])
+[WARN] [1797315969.800790940]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.679217])
+[WARN] [1797315969.816936754]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.662655])
+[WARN] [1797315969.832585076]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.646093])
+[WARN] [1797315969.848316598]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.629531])
+[WARN] [1797315969.864631364]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.612969])
+[WARN] [1797315969.880549908]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.596407])
+[WARN] [1797315969.896144576]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.579845])
+[WARN] [1797315969.912611357]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.563283])
+[WARN] [1797315969.928259783]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.546721])
+[WARN] [1797315969.944847265]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.530159])
+[WARN] [1797315969.960144479]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.513597])
+[WARN] [1797315969.975932723]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.497035])
+[WARN] [1797315969.992523690]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.480473])
+[WARN] [1797315970.008365739]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.463911])
+[WARN] [1797315970.024956328]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.447349])
+[WARN] [1797315970.040765500]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.430787])
+[WARN] [1797315970.056193179]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.414225])
+[WARN] [1797315970.072515233]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.397663])
+[WARN] [1797315970.088737632]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.381101])
+[WARN] [1797315970.104059179]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.364539])
+[WARN] [1797315970.120605797]: Oh no! I hit the wall! (Clamping from [x=11.116270, y=2.347977])
+[pose_to_tf-2] killing on exit
+[sensor_frames-3] killing on exit
+[turtlesim-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

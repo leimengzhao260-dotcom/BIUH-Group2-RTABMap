@@ -1,0 +1,14 @@
+Excerpt of actual runtime output
+Full local log SHA-256: ce910a368699867489848cc749ba4dc9ebe902ff9d80583516829b3831721b49
+
+[INFO] [1797318400.113891463]: Opening /home/shanyunlai/??????/Autonomous_Driving_New_Project/Submissions/Week3/?????????-???2-2023010104-???3???/bags/week3-motion.bag
+Waiting 0.2 seconds after advertising topics... done.
+Hit space to toggle paused, or 's' to step.
+Done.
+
+ [DELAYED]  Bag Time:      3.047000   Duration: 0.000000 / 23.531000   Delay: 0.00 
+ [RUNNING]  Bag Time:      3.047000   Duration: 0.000000 / 23.531000               
+ [RUNNING]  Bag Time:     26.493428   Duration: 23.446428 / 23.531000               
+ [RUNNING]  Bag Time:     26.523608   Duration: 23.476608 / 23.531000               
+ [RUNNING]  Bag Time:     26.543737   Duration: 23.496737 / 23.531000               
+Intermediate terminal progress updates omitted: 1129.

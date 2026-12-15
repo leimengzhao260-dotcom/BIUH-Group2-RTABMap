@@ -1,0 +1,10 @@
+[INFO] [1797318398.627108474]: rviz version 1.14.26
+[INFO] [1797318398.627135902]: compiled against Qt version 5.12.8
+[INFO] [1797318398.627142353]: compiled against OGRE version 1.9.0 (Ghadamon)
+[INFO] [1797318398.630541236]: Forcing OpenGl version 0.
+[INFO] [1797318398.738127611]: Stereo is NOT SUPPORTED
+[INFO] [1797318398.738158428]: OpenGL device: llvmpipe (LLVM 12.0.0, 256 bits)
+[INFO] [1797318398.738169578]: OpenGl version: 3.1 (GLSL 1.4).
+Error in XmlRpcClient::writeRequest: write error (拒绝连接).
+Error in XmlRpcClient::writeRequest: write error (拒绝连接).
+Error in XmlRpcClient::writeRequest: write error (拒绝连接).

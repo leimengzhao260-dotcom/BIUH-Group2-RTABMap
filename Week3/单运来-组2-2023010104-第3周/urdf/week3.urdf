@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<robot name="week3_car">
+  <link name="base_link">
+    <inertial><origin xyz="0 0 .02"/><mass value="4"/><inertia ixx=".0333" ixy="0" ixz="0" iyy=".0708" iyz="0" izz=".0975"/></inertial>
+    <visual><origin xyz="0 0 .02"/><geometry><box size=".45 .30 .10"/></geometry><material name="blue"><color rgba=".1 .35 .85 1"/></material></visual>
+    <collision><origin xyz="0 0 .02"/><geometry><box size=".45 .30 .10"/></geometry></collision>
+  </link>
+  <gazebo reference="base_link"><material>Gazebo/Blue</material></gazebo>
+  <link name="left_front_wheel">
+    <inertial><mass value=".32"/><inertia ixx=".00057" ixy="0" ixz="0" iyy=".00102" iyz="0" izz=".00057"/></inertial>
+    <visual><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius=".08" length=".055"/></geometry></visual>
+    <collision><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius=".08" length=".055"/></geometry></collision>
+  </link>
+  <joint name="left_front_joint" type="continuous">
+    <parent link="base_link"/><child link="left_front_wheel"/><origin xyz="0.15 0.18 0"/><axis xyz="0 1 0"/>
+  </joint>
+  <gazebo reference="left_front_wheel"><material>Gazebo/Black</material><mu1>1.05</mu1><mu2>0.055</mu2><fdir1>1 0 0</fdir1></gazebo>
+  <link name="right_front_wheel">
+    <inertial><mass value=".32"/><inertia ixx=".00057" ixy="0" ixz="0" iyy=".00102" iyz="0" izz=".00057"/></inertial>
+    <visual><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius=".08" length=".055"/></geometry></visual>
+    <collision><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius=".08" length=".055"/></geometry></collision>
+  </link>
+  <joint name="right_front_joint" type="continuous">
+    <parent link="base_link"/><child link="right_front_wheel"/><origin xyz="0.15 -0.18 0"/><axis xyz="0 1 0"/>
+  </joint>
+  <gazebo reference="right_front_wheel"><material>Gazebo/Black</material><mu1>1.05</mu1><mu2>0.055</mu2><fdir1>1 0 0</fdir1></gazebo>
+  <link name="left_rear_wheel">
+    <inertial><mass value=".32"/><inertia ixx=".00057" ixy="0" ixz="0" iyy=".00102" iyz="0" izz=".00057"/></inertial>
+    <visual><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius=".08" length=".055"/></geometry></visual>
+    <collision><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius=".08" length=".055"/></geometry></collision>
+  </link>
+  <joint name="left_rear_joint" type="continuous">
+    <parent link="base_link"/><child link="left_rear_wheel"/><origin xyz="-0.15 0.18 0"/><axis xyz="0 1 0"/>
+  </joint>
+  <gazebo reference="left_rear_wheel"><material>Gazebo/Black</material><mu1>1.05</mu1><mu2>0.055</mu2><fdir1>1 0 0</fdir1></gazebo>
+  <link name="right_rear_wheel">
+    <inertial><mass value=".32"/><inertia ixx=".00057" ixy="0" ixz="0" iyy=".00102" iyz="0" izz=".00057"/></inertial>
+    <visual><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius=".08" length=".055"/></geometry></visual>
+    <collision><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius=".08" length=".055"/></geometry></collision>
+  </link>
+  <joint name="right_rear_joint" type="continuous">
+    <parent link="base_link"/><child link="right_rear_wheel"/><origin xyz="-0.15 -0.18 0"/><axis xyz="0 1 0"/>
+  </joint>
+  <gazebo reference="right_rear_wheel"><material>Gazebo/Black</material><mu1>1.05</mu1><mu2>0.055</mu2><fdir1>1 0 0</fdir1></gazebo>
+  <link name="marker_link"/>
+  <joint name="marker_joint" type="fixed">
+    <parent link="base_link"/><child link="marker_link"/><origin xyz=".10 0 .085"/>
+  </joint>
+  <gazebo>
+    <plugin name="four_wheel_drive" filename="libgazebo_ros_skid_steer_drive.so">
+      <robotNamespace>/</robotNamespace>
+      <leftFrontJoint>left_front_joint</leftFrontJoint><rightFrontJoint>right_front_joint</rightFrontJoint>
+      <leftRearJoint>left_rear_joint</leftRearJoint><rightRearJoint>right_rear_joint</rightRearJoint>
+      <wheelSeparation>.36</wheelSeparation><wheelDiameter>.16</wheelDiameter><torque>8</torque><updateRate>40</updateRate>
+      <commandTopic>cmd_vel</commandTopic><odometryTopic>odom</odometryTopic>
+      <odometryFrame>odom</odometryFrame><robotBaseFrame>base_link</robotBaseFrame><broadcastTF>true</broadcastTF>
+    </plugin>
+  </gazebo>
+</robot>

@@ -1,0 +1,5 @@
+[INFO] [1797317968.919698423]: Subscribing to /cmd_vel
+[INFO] [1797317968.921680166]: Subscribing to /odom
+[INFO] [1797317968.922477850]: Subscribing to /tf
+[INFO] [1797317968.923460469]: Subscribing to /tf_static
+[INFO] [1797317969.137034877, 3.047000000]: Recording to '/home/shanyunlai/??????/Autonomous_Driving_New_Project/Submissions/Week3/?????????-???2-2023010104-???3???/bags/week3-motion.bag'.

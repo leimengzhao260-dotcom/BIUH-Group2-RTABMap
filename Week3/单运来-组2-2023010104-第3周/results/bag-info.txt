@@ -1,0 +1,15 @@
+path:        /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week3/单运来-组2-2023010104-第3周/bags/week3-motion.bag
+version:     2.0
+duration:    23.5s
+start:       Jan 01 1970 08:00:03.05 (3.05)
+end:         Jan 01 1970 08:00:26.58 (26.58)
+size:        888.2 KB
+messages:    2058
+compression: none [2/2 chunks]
+types:       geometry_msgs/Twist [9f195f881246fdfa2798d1d3eebca84a]
+             nav_msgs/Odometry   [cd5e73d190d741a2f92e81eda573aca7]
+             tf2_msgs/TFMessage  [94810edda583a504dfda3829e70d7eec]
+topics:      /cmd_vel     173 msgs    : geometry_msgs/Twist
+             /odom        942 msgs    : nav_msgs/Odometry  
+             /tf          942 msgs    : tf2_msgs/TFMessage 
+             /tf_static     1 msg     : tf2_msgs/TFMessage

@@ -1,0 +1,82 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using CATKIN_DEVEL_PREFIX: /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/devel
+-- Using CMAKE_PREFIX_PATH: /opt/ros/noetic
+-- This workspace overlays: /opt/ros/noetic
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Found PY_em: /usr/lib/python3/dist-packages/em.py  
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/build/test_results
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+-- Found Threads: TRUE  
+-- Using Python nosetests: /usr/bin/nosetests3
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 1 packages in topological order:
+-- ~~  - beginner_tutorials
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'beginner_tutorials'
+-- ==> add_subdirectory(beginner_tutorials)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- beginner_tutorials: 0 messages, 1 services
+-- Installing devel-space wrapper /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/src/beginner_tutorials/scripts/add_two_ints_server.py to /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/devel/lib/beginner_tutorials
+-- Installing devel-space wrapper /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/src/beginner_tutorials/scripts/add_two_ints_client.py to /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/devel/lib/beginner_tutorials
+-- Installing devel-space wrapper /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/src/beginner_tutorials/scripts/pose_to_tf.py to /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/devel/lib/beginner_tutorials
+-- Installing devel-space wrapper /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/src/beginner_tutorials/scripts/sensor_frames.py to /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/devel/lib/beginner_tutorials
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/build
+Scanning dependencies of target _beginner_tutorials_generate_messages_check_deps_AddTwoInts
+[  0%] Built target _beginner_tutorials_generate_messages_check_deps_AddTwoInts
+Scanning dependencies of target beginner_tutorials_generate_messages_py
+Scanning dependencies of target beginner_tutorials_generate_messages_eus
+[ 14%] Generating Python code from SRV beginner_tutorials/AddTwoInts
+[ 28%] Generating EusLisp code from beginner_tutorials/AddTwoInts.srv
+[ 42%] Generating EusLisp manifest code for beginner_tutorials
+[ 57%] Generating Python srv __init__.py for beginner_tutorials
+[ 57%] Built target beginner_tutorials_generate_messages_py
+Scanning dependencies of target beginner_tutorials_generate_messages_cpp
+[ 71%] Generating C++ code from beginner_tutorials/AddTwoInts.srv
+[ 71%] Built target beginner_tutorials_generate_messages_eus
+Scanning dependencies of target beginner_tutorials_generate_messages_lisp
+[ 85%] Generating Lisp code from beginner_tutorials/AddTwoInts.srv
+[ 85%] Built target beginner_tutorials_generate_messages_lisp
+Scanning dependencies of target beginner_tutorials_generate_messages_nodejs
+[100%] Generating Javascript code from beginner_tutorials/AddTwoInts.srv
+[100%] Built target beginner_tutorials_generate_messages_nodejs
+[100%] Built target beginner_tutorials_generate_messages_cpp
+Scanning dependencies of target beginner_tutorials_generate_messages
+[100%] Built target beginner_tutorials_generate_messages
+Base path: /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws
+Source space: /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/src
+Build space: /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/build
+Devel space: /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/devel
+Install space: /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/install
+Creating symlink "/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/src/CMakeLists.txt" pointing to "/opt/ros/noetic/share/catkin/cmake/toplevel.cmake"
+####
+#### Running command: "cmake /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/src -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCATKIN_DEVEL_PREFIX=/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/devel -DCMAKE_INSTALL_PREFIX=/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/install -G Unix Makefiles" in "/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/build"
+####
+####
+#### Running command: "make -j2" in "/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Week03/build_ws/build"
+####

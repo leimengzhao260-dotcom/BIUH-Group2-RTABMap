@@ -1,0 +1,7 @@
+[INFO] [1797315971.762578730]: rviz version 1.14.26
+[INFO] [1797315971.762599879]: compiled against Qt version 5.12.8
+[INFO] [1797315971.762604490]: compiled against OGRE version 1.9.0 (Ghadamon)
+[INFO] [1797315971.764793067]: Forcing OpenGl version 0.
+[INFO] [1797315971.891167412]: Stereo is NOT SUPPORTED
+[INFO] [1797315971.891205653]: OpenGL device: llvmpipe (LLVM 12.0.0, 256 bits)
+[INFO] [1797315971.891218710]: OpenGl version: 3.1 (GLSL 1.4).

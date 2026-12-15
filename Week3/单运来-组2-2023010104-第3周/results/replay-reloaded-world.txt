@@ -1,0 +1,46 @@
+... logging to /tmp/week3-ros-d5ozdx9x/log/0eab06a8-f856-11f1-a683-ff7fe4bbf6b4/roslaunch-syl-15953.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week3/单运来-组2-2023010104-第3周/launch/vehicle.launch
+[1mstarted roslaunch server http://127.0.0.1:44011/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /gazebo/enable_ros_network: True
+ * /robot_description: <?xml version="1....
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /use_sim_time: True
+
+NODES
+  /
+    gazebo (gazebo_ros/gzserver)
+    robot_state_publisher (robot_state_publisher/robot_state_publisher)
+    spawn_week3 (gazebo_ros/spawn_model)
+
+[1mROS_MASTER_URI=http://127.0.0.1:11431[0m
+]2;/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week3/单运来-组2-2023010104-第3周/launch/vehicle.launch http://127.0.0.1:11431
+[1mprocess[gazebo-1]: started with pid [16000][0m
+[1mprocess[spawn_week3-2]: started with pid [16004][0m
+[1mprocess[robot_state_publisher-3]: started with pid [16006][0m
+[WARN] [1797318393.135442099]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[INFO] [1797318393.384862, 0.000000]: Loading model XML from ros parameter robot_description
+[INFO] [1797318393.386702, 0.000000]: Waiting for service /gazebo/spawn_urdf_model
+[INFO] [1797318393.690390, 0.000000]: Calling service /gazebo/spawn_urdf_model
+[INFO] [1797318393.863706, 0.177000]: Spawn status: SpawnModel: Successfully spawned entity
+[WARN] [1797318393.871869100, 0.177000000]: GazeboRosSkidSteerDrive Plugin (ns = //) missing <covariance_x>, defaults to 0.000100
+[WARN] [1797318393.871894004, 0.177000000]: GazeboRosSkidSteerDrive Plugin (ns = //) missing <covariance_y>, defaults to 0.000100
+[WARN] [1797318393.871901158, 0.177000000]: GazeboRosSkidSteerDrive Plugin (ns = //) missing <covariance_yaw>, defaults to 0.010000
+[1m[spawn_week3-2] process has finished cleanly
+log file: /tmp/week3-ros-d5ozdx9x/log/0eab06a8-f856-11f1-a683-ff7fe4bbf6b4/spawn_week3-2*.log[0m
+[robot_state_publisher-3] killing on exit
+[gazebo-1] killing on exit
+terminate called after throwing an instance of 'boost::wrapexcept<boost::lock_error>'
+  what():  boost: mutex lock failed in pthread_mutex_lock: Invalid argument
+Aborted (core dumped)
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

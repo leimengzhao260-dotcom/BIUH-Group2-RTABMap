@@ -1,0 +1,61 @@
+$ roscore -p 11431
+$ roslaunch beginner_tutorials vehicle.launch gui:=false
+$ rostopic echo -n 1 /odom
+WARNING: topic [/odom] does not appear to be published yet
+header: 
+  seq: 2
+  stamp: 
+    secs: 0
+    nsecs: 252000000
+  frame_id: "odom"
+child_frame_id: "base_link"
+pose: 
+  pose: 
+    position: 
+      x: 6.270925331975877e-06
+      y: -4.147667180919336e-05
+      z: 0.0
+    orientation: 
+      x: 2.45077824035013e-05
+      y: -2.220107190031752e-08
+      z: 1.940867662943921e-07
+      w: 0.9999999996996654
+  covariance: [0.0001, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0001, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1000000000000.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1000000000000.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1000000000000.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01]
+twist: 
+  twist: 
+    linear: 
+      x: -1.319587065615108e-05
+      y: 0.0011010542356327628
+      z: 0.0
+    angular: 
+      x: 0.0
+      y: 0.0
+      z: 0.0004781712330039904
+  covariance: [0.0001, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0001, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1000000000000.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1000000000000.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1000000000000.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01]
+---
+Stop verification /gazebo: exit=0 rosnode: node is [/gazebo]
+pinging /gazebo with a timeout of 3.0s
+ERROR: connection refused to [http://127.0.0.1:44133/]
+Stop verification /gazebo_gui: exit=0 rosnode: node is [/gazebo_gui]
+cannot ping [/gazebo_gui]: unknown node
+Stop verification /robot_state_publisher: exit=0 rosnode: node is [/robot_state_publisher]
+cannot ping [/robot_state_publisher]: unknown node
+$ rosparam set /use_sim_time true
+
+$ rosrun rviz rviz -d '/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week3/单运来-组2-2023010104-第3周/rviz/replay.rviz'
+$ rosbag play --clock '/home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week3/单运来-组2-2023010104-第3周/bags/week3-motion.bag'
+$ rostopic echo -n 1 /clock
+clock: 
+  secs: 6
+  nsecs: 865959818
+---
+$ rostopic info /odom
+Type: nav_msgs/Odometry
+
+Publishers: 
+ * /gazebo (http://127.0.0.1:44133/)
+ * /play_1797318400109387241 (http://127.0.0.1:36935/)
+
+Subscribers: 
+ * /rviz_1797318398627211981 (http://127.0.0.1:33853/)
+PASS replay
