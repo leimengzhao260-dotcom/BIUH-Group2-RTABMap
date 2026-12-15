@@ -1,0 +1,6 @@
+<launch>
+  <!-- Convenience launch for Task 2/3: Turtlesim + dynamic pose TF + static sensor TF. -->
+  <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen" />
+  <node pkg="beginner_tutorials" type="pose_to_tf.py" name="pose_to_tf" output="screen" />
+  <node pkg="beginner_tutorials" type="static_sensor_tf.py" name="static_sensor_tf" output="screen" />
+</launch>

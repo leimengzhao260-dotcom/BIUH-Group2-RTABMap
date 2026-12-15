@@ -1,0 +1,20 @@
+<launch>
+  <arg name="world_name" default="$(env HOME)/Week3/worlds/week3.world"/>
+  <arg name="model_file" default="$(env HOME)/Week3/urdf/week3_car.urdf"/>
+  <arg name="gui" default="true"/>
+  <arg name="paused" default="false"/>
+  <arg name="use_sim_time" default="true"/>
+  <arg name="spawn_z" default="0.13"/>
+
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world_name)"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="paused" value="$(arg paused)"/>
+    <arg name="use_sim_time" value="$(arg use_sim_time)"/>
+  </include>
+
+  <param name="robot_description" textfile="$(arg model_file)"/>
+  <node pkg="gazebo_ros" type="spawn_model" name="spawn_week3_car"
+        args="-urdf -param robot_description -model week3_car -x 0 -y 0 -z $(arg spawn_z)"
+        output="screen"/>
+</launch>

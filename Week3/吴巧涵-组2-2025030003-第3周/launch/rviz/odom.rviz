@@ -1,0 +1,66 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Camera Axes1
+      Splitter Ratio: 0.55
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz/Grid
+      Enabled: true
+      Name: Grid
+      Plane Cell Count: 15
+      Cell Size: 1
+      Value: true
+    - Class: rviz/TF
+      Enabled: true
+      Frames:
+        base_link:
+          Value: true
+        camera_link:
+          Value: true
+        camera_optical_frame:
+          Value: false
+        imu_link:
+          Value: false
+        laser:
+          Value: false
+        odom:
+          Value: true
+        All Enabled: false
+      Name: TF
+      Show Arrows: false
+      Show Axes: true
+      Show Names: true
+      Marker Scale: 0.75
+      Value: true
+    - Class: rviz/Axes
+      Enabled: true
+      Name: Camera Axes
+      Reference Frame: camera_link
+      Length: 0.4
+      Radius: 0.017
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 34; 36; 43
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 2.3
+      Target Frame: base_link
+      Pitch: 0.65
+      Yaw: 1.15
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+Window Geometry:
+  Width: 1220
+  Height: 760

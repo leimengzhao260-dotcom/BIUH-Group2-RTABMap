@@ -1,0 +1,8 @@
+<launch>
+  <!-- Static sensor mounting transforms: base_link -> laser, imu_link, camera_link,
+       and camera_link -> camera_optical_frame. Run after sourcing the Catkin workspace. -->
+  <node pkg="beginner_tutorials"
+        type="static_sensor_tf.py"
+        name="static_sensor_tf"
+        output="screen" />
+</launch>

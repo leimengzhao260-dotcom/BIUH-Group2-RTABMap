@@ -1,0 +1,67 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Recorded Odometry1
+      Splitter Ratio: 0.52
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz/Grid
+      Enabled: true
+      Name: Grid
+      Value: true
+    - Class: rviz/TF
+      Enabled: true
+      Name: TF
+      Show Names: true
+      Show Axes: true
+      Marker Scale: 0.75
+      Value: true
+    - Class: rviz/Odometry
+      Angle Tolerance: 0.03
+      Enabled: true
+      Keep: 200
+      Name: Recorded Odometry
+      Position Tolerance: 0.02
+      Queue Size: 10
+      Shape:
+        Alpha: 1
+        Axes Length: 1
+        Axes Radius: 0.1
+        Color: 255; 125; 45
+        Head Length: 0.03
+        Head Radius: 0.01
+        Shaft Length: 0.08
+        Shaft Radius: 0.006
+        Value: Arrow
+      Topic: /odom
+      Unreliable: false
+      Covariance:
+        Value: false
+        Orientation:
+          Value: false
+        Position:
+          Value: false
+      Value: true
+  Enabled: true
+  Global Options:
+    Fixed Frame: odom
+    Background Color: 34; 36; 43
+    Frame Rate: 30
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 2.4
+      Target Frame: <Fixed Frame>
+      Pitch: 1.0
+      Yaw: 0.75
+      Focal Point:
+        X: 0.45
+        Y: 0.16
+        Z: 0
+Window Geometry:
+  Width: 1220
+  Height: 760
