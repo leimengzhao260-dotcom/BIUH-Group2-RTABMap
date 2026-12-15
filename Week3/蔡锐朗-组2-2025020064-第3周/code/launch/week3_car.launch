@@ -1,0 +1,20 @@
+<launch>
+  <!-- 世界文件，可通过 world_name 参数替换 -->
+  <arg name="world_name" default="$(find beginner_tutorials)/worlds/week3.world"/>
+
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world_name)"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="true"/>
+  </include>
+
+  <!-- 加载四轮车模型并放入场景 -->
+  <param name="robot_description" textfile="$(find beginner_tutorials)/urdf/week3_car.urdf"/>
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model"
+        args="-param robot_description -urdf -model week3_car -z 0.10"/>
+
+  <!-- 键盘控制 -->
+  <node name="teleop_twist_keyboard" pkg="teleop_twist_keyboard"
+        type="teleop_twist_keyboard.py" output="screen"/>
+</launch>
