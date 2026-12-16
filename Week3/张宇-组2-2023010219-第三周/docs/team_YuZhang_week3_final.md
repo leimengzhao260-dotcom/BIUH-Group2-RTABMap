@@ -1,5 +1,7 @@
 # ROS 1 实训 Week3 实验报告
 
+**GitHub 提交目录：** [第 2 组 Week3 · 本人目录](https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week3/%E5%BC%A0%E5%AE%87-%E7%BB%842-2023010219-%E7%AC%AC%E4%B8%89%E5%91%A8)
+
 - 团队/个人：team_2
 - 姓名：Zhang yu
 - 学号：2023010219
