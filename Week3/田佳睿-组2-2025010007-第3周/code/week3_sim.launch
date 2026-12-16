@@ -1,0 +1,17 @@
+<launch>
+  <arg name="world_name" default="$(find gazebo_ros)/../../worlds/empty.world"/>
+  <param name="robot_description" command="xacro /home/tian/Week3/urdf/four_wheel_car.xacro"/>
+  
+  <!-- 直接指定 world 文件绝对路径 -->
+  <arg name="world" default="/home/tian/Week3/worlds/week3.world"/>
+  
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world)"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="true"/>
+  </include>
+
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model"
+        args="-param robot_description -urdf -model four_wheel_car" />
+</launch>
