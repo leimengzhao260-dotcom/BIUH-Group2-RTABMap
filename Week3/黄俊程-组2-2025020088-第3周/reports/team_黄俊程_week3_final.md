@@ -81,7 +81,7 @@ catkin_package(
 
 改完 `catkin_make`，输出里能看到 `beginner_tutorials: 0 messages, 1 services` 和 `Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy`，说明服务类型已经生成；`rossrv show beginner_tutorials/AddTwoInts` 也能把 a、b、sum 三个字段读出来。
 
-![服务定义与构建配置](../imgs/02_service_definition.png)
+![服务定义与构建配置](../images/02_service_definition.png)
 
 #### 2.1.2 服务端
 
@@ -144,7 +144,7 @@ def add_two_ints_client(x, y):
 | 第 1 次 | a=3, b=5 | sum=8 |
 | 第 2 次 | a=-7, b=12 | sum=5 |
 
-![服务端与客户端运行](../imgs/01_service_run.png)
+![服务端与客户端运行](../images/01_service_run.png)
 
 **请求由谁发出、结果由谁计算并返回**：请求由**客户端**（`add_two_ints_client` 节点）通过 `ServiceProxy` 发出；服务端 `add_two_ints_server` 收到请求后在自己的回调 `handle_add_two_ints` 里完成加法，把结果封装成 `AddTwoIntsResponse` 返回；客户端只是等在 `ServiceProxy` 调用处接收这个响应并打印。可以从截图里对上：服务端窗口先打印"收到请求: a=3, b=5"，再打印"计算完成，返回响应: sum=8"，客户端窗口紧接着才打印"收到响应: 3 + 5 = 8"。
 
@@ -224,7 +224,7 @@ rospy.spin()
 
 相机光学坐标系按 REP 103 的约定：**z 轴指向相机前方（即车体 +x）**、**x 轴指向右方（即车体 −y）**、**y 轴指向下方（即车体 −z）**。用 `rpy=(-π/2, 0, -π/2)` 正好完成这个旋转——先绕 Z 轴 −90° 把车体的 x 转到光学系的 z，再绕 X 轴 −90° 把车体的 y/z 换成光学系的 x/y。`tf_echo camera_link camera_optical_frame` 输出的四元数 `[-0.500, 0.500, -0.500, 0.500]` 和 RPY `[-90, 0, -90]` 与手算一致。
 
-![TF 节点运行与运动前读数](../imgs/03_tf_running.png)
+![TF 节点运行与运动前读数](../images/03_tf_running.png)
 
 #### 2.2.3 运动前后的读数
 
@@ -237,7 +237,7 @@ rospy.spin()
 | `tf_echo base_link camera_link` | — | Translation [0.200, 0.000, 0.300]，RPY [0, 0, 0] |
 | `tf_echo camera_link camera_optical_frame` | — | Translation [0.000, 0.000, 0.000]，RPY [−90, 0, −90] |
 
-![运动前后的 tf_echo 读数与安装关系](../imgs/04_tf_echo_and_static.png)
+![运动前后的 tf_echo 读数与安装关系](../images/04_tf_echo_and_static.png)
 
 几个能直接看出来的结论：
 
@@ -257,7 +257,7 @@ base_link → camera_link  /
 camera_link → camera_optical_frame
 ```
 
-![view_frames 生成的 TF 树](../imgs/10_tf_frames_pdf.png)
+![view_frames 生成的 TF 树](../images/10_tf_frames_pdf.png)
 
 从图里能确认两点：一是各分支都连通（从 odom 出发能走到每一个 frame），二是每个子坐标系只有一个父坐标系（没有出现一个 frame 挂两个父节点的情况，否则 view_frames 会把冲突标出来）。
 
@@ -269,13 +269,13 @@ camera_link → camera_optical_frame
 
 #### 2.3.1 Fixed Frame = odom
 
-![Fixed Frame 为 odom](../imgs/05_rviz_fixed_odom.png)
+![Fixed Frame 为 odom](../images/05_rviz_fixed_odom.png)
 
 左上角 Global Options 里 `Fixed Frame: odom`，Axes 显示的 `Reference Frame: camera_link`。3D 视图里 `odom` 原点固定在画面偏上的位置，`base_link`、`laser`、`imu_link`、`camera_link` 一起落在乌龟当前的位置——也就是"以世界（里程计）为基准看车体在哪儿"。
 
 #### 2.3.2 Fixed Frame = base_link
 
-![Fixed Frame 为 base_link](../imgs/06_rviz_fixed_base_link.png)
+![Fixed Frame 为 base_link](../images/06_rviz_fixed_base_link.png)
 
 把 Fixed Frame 改成 `base_link` 以后，`base_link` 被固定在原点，`odom` 反而跑到了画面的另一侧，`camera_link` / `camera_optical_frame` 仍然在车体上方 0.30 m 处，姿态也仍然是绕 X 轴 −90°、绕 Z 轴 −90°。
 
@@ -321,7 +321,7 @@ roslaunch beginner_tutorials week3_gazebo.launch
 
 日志里能看到 `Spawn status: SpawnModel: Successfully spawned entity`，`rostopic list` 里出现了 `/cmd_vel`、`/odom`、`/tf`、`/clock` 和 `/gazebo/model_states`。
 
-![Gazebo 中的四轮车与运行中的话题](../imgs/07_gazebo_car_drive.png)
+![Gazebo 中的四轮车与运行中的话题](../images/07_gazebo_car_drive.png)
 
 #### 2.4.2 键盘控制
 
@@ -348,7 +348,7 @@ rosbag info ~/Week3/bags/week3_drive.bag
 | /tf | 1285 msgs，tf2_msgs/TFMessage |
 | /tf_static | 1 msgs，tf2_msgs/TFMessage |
 
-![rosbag 录制与 rosbag info](../imgs/08_rosbag_info.png)
+![rosbag 录制与 rosbag info](../images/08_rosbag_info.png)
 
 录制时终端会提示"Less than 5 × 1G of space free on disk"，是因为虚拟机根分区只剩 3.8 G（装 Gazebo 用掉了 1 G 多）；这个只是 rosbag 的空间预警，包本身只有 1.2 MB，录制和回放都正常。
 
@@ -363,7 +363,7 @@ rosbag play --clock ~/Week3/bags/week3_drive.bag
 
 RViz 里加了 TF 显示和一个订阅 `/odom` 的 Odometry 显示，Keep 设成 300 帧，这样历史位姿会一直留着，画出小车走过的轨迹。
 
-![关闭 Gazebo 后在 RViz 中回放轨迹](../imgs/09_rviz_bag_replay.png)
+![关闭 Gazebo 后在 RViz 中回放轨迹](../images/09_rviz_bag_replay.png)
 
 回放结束（终端打出 `Done.`）后轨迹还在：一段直线（前进）、一个明显的转弯（左转）、再一段直线（第二次前进），和实际控制的动作对得上。
 
