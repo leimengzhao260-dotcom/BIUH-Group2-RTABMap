@@ -1,0 +1,14 @@
+path:        bags/week3.bag
+version:     2.0
+duration:    19.0s
+start:       Jan 01 1970 00:00:41.92 (41.92)
+end:         Jan 01 1970 00:01:00.96 (60.96)
+size:        895.6 KB
+messages:    2100
+compression: none [2/2 chunks]
+types:       geometry_msgs/Twist [9f195f881246fdfa2798d1d3eebca84a]
+             nav_msgs/Odometry   [cd5e73d190d741a2f92e81eda573aca7]
+             tf2_msgs/TFMessage  [94810edda583a504dfda3829e70d7eec]
+topics:      /cmd_vel   194 msgs    : geometry_msgs/Twist
+             /odom      953 msgs    : nav_msgs/Odometry  
+             /tf        953 msgs    : tf2_msgs/TFMessage

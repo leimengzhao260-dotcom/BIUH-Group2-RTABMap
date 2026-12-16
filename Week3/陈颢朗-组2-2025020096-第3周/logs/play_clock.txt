@@ -1,0 +1,10 @@
+Type: rosgraph_msgs/Clock
+
+Publishers: 
+ * /play_1796894791973586085 (http://localhost:34131/)
+
+Subscribers: 
+ * /rviz_1796894781979029764 (http://localhost:34259/)
+ * /play_1796894791973586085 (http://localhost:34131/)
+
+

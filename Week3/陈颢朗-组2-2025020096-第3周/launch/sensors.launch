@@ -1,0 +1,11 @@
+<launch>
+  <!-- x y z qx qy qz qw parent child -->
+  <node pkg="tf2_ros" type="static_transform_publisher" name="laser_mount"
+        args="0.12 0 0.18 0 0 0 1 base_link laser"/>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="imu_mount"
+        args="-0.08 0 0.06 0 0 0 1 base_link imu_link"/>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="camera_mount"
+        args="0.20 0 0.30 0 0 0 1 base_link camera_link"/>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="optical_axes"
+        args="0 0 0 -0.5 0.5 -0.5 0.5 camera_link camera_optical_frame"/>
+</launch>
