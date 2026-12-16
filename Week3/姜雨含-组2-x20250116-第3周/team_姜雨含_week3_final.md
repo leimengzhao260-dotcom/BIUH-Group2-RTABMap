@@ -1,5 +1,7 @@
 # ROS Noetic 第三周综合实验报告
 
+**GitHub 提交目录：** [第 2 组 Week3 · 本人目录](https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week3/%E5%A7%9C%E9%9B%A8%E5%90%AB-%E7%BB%842-x20250116-%E7%AC%AC3%E5%91%A8)
+
 **姓名：** 姜雨含 
 **学号：** x20250116  
 **组别：** 第2组  
