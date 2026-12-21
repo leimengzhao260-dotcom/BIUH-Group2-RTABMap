@@ -1,0 +1,6 @@
+CSV headers match the task description
+unique ids/times: 75 scans, 74 odom rows
+paired rows=74, sorted, all |dt|<=100 ms
+tie S007 -> 500 ms; S074 |dt|=100 accepted; S075 skipped
+keyframes: 0.50 m -> 15, 0.30 m -> 24; exact boundary rows kept
+retest: float 20 -> Decimal 24 keyframes
