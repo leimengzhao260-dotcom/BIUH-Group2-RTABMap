@@ -1,0 +1,22 @@
+<launch>
+  <!-- Week3 任务4：Gazebo 加载保存的场景 week3.world，并把四轮车模加载进场景 -->
+
+  <arg name="world_name" default="$(find gazebo_ros)/worlds/empty.world"/>
+  <arg name="model_file" default="$(find beginner_tutorials)/urdf/week3_four_wheels.urdf"/>
+
+  <!-- 启动 Gazebo（Classic 11）并重载场景 -->
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world_name)"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="true"/>
+    <arg name="headless" value="false"/>
+    <arg name="debug" value="false"/>
+  </include>
+
+  <!-- 读取 URDF 到参数服务器，再用 spawn_model 放进 Gazebo -->
+  <param name="robot_description" textfile="$(arg model_file)"/>
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model"
+        args="-urdf -param robot_description -model week3_four_wheels -x 0 -y 0 -z 0.20"
+        output="screen"/>
+</launch>

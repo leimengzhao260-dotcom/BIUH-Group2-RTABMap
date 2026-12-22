@@ -1,0 +1,21 @@
+<launch>
+  <!-- 任务2：传感器相对车体的静态安装关系（父坐标系 base_link） -->
+
+  <!-- 激光雷达 laser：车体前方 0.12 m、上方 0.24 m，朝向与车体一致（X 前、Y 左、Z 上） -->
+  <node pkg="tf2_ros" type="static_transform_publisher" name="laser_tf"
+        args="0.12 0 0.24 0 0 0 base_link laser" />
+
+  <!-- IMU imu_link：车体中心正上方 0.08 m，朝向与车体一致 -->
+  <node pkg="tf2_ros" type="static_transform_publisher" name="imu_tf"
+        args="0 0 0.08 0 0 0 base_link imu_link" />
+
+  <!-- 相机 camera_link：车体前方 0.20 m、上方 0.30 m，安装方向与车体一致 -->
+  <node pkg="tf2_ros" type="static_transform_publisher" name="camera_tf"
+        args="0.20 0 0.30 0 0 0 base_link camera_link" />
+
+  <!-- 相机光学坐标系 camera_optical_frame：按 REP 103，Z 向前、X 向右、Y 向下。
+       相对 camera_link 的位置相同，旋转四元数 (x,y,z,w)=(-0.5, 0.5, -0.5, 0.5)，
+       等价于 rpy = (-pi/2, 0, -pi/2) -->
+  <node pkg="tf2_ros" type="static_transform_publisher" name="camera_optical_tf"
+        args="0 0 0 -0.5 0.5 -0.5 0.5 camera_link camera_optical_frame" />
+</launch>
