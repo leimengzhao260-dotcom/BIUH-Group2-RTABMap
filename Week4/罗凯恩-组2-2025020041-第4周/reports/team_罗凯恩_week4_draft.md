@@ -14,7 +14,7 @@
 
 我将房间设计为 6 m × 4 m 的矩形，左下角为坐标原点。小车从 (1.00, 1.00) 出发，沿 X 轴正方向连续小步移动，到达 (1.50, 1.00) 后原地逆时针转向 90°，再沿 Y 轴正方向移动至 (1.50, 1.50)。
 
-![房间及运动路线](images/room_route.svg)
+![房间及运动路线](../images/room_route.svg)
 
 选择这条路线，是为了在同一组数据中检验连续小步、恰好达到位移阈值以及原地转向等不同情况。雷达与车体坐标原点重合，左、前、右三束测距依据固定墙面的位置计算。
 
@@ -22,14 +22,14 @@
 
 首先建立 `odom.csv` 和 `scans.csv`，再编写 `pairing.py`。每次扫描寻找绝对时间差最小的里程计记录；若有两个候选记录的时差相同，则选择较早的一条。时差不超过 100 ms 才允许配对。
 
-运行命令：`python pairing.py`
+运行命令：`python code/pairing.py`
 
 9 条扫描中成功配对 8 条，跳过 1 条，结果写入 `paired_scans.csv`。
 
 - S01：1100 ms 与 1000 ms 和 1200 ms 均相差 100 ms，选择较早的 1000 ms。
 - S05：1750 ms 最近的里程计时刻是 1600 ms，时差为 150 ms，因此跳过。
 
-![时间配对运行结果](images/pairing_result.webp)
+![时间配对运行结果](../images/pairing_result.webp)
 
 ## 3. 关键帧筛选与阈值对比
 
@@ -37,8 +37,8 @@
 
 分别运行：
 
-- `python keyframe_selection.py 0.50`
-- `python keyframe_selection.py 0.30`
+- `python code/keyframe_selection.py 0.50`
+- `python code/keyframe_selection.py 0.30`
 
 | 位移阈值 | 保留帧 | 数量 | 跳过数量 |
 | --- | --- | ---: | ---: |
@@ -57,7 +57,7 @@
 - 仅使用大于等于判断：False。
 - 加入容差后：True。
 
-![浮点精度验证](images/precision_test.webp)
+![浮点精度验证](../images/precision_test.webp)
 
 该测试用于验证潜在的边界问题，不代表原始配对数据曾出现运行失败。
 

@@ -1,11 +1,14 @@
 import csv
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
 import math
 import sys
 
 # 默认使用0.50米阈值，也可以通过终端指定
 threshold = float(sys.argv[1]) if len(sys.argv) > 1 else 0.50
 
-with open("paired_scans.csv", encoding="utf-8-sig") as f:
+with open(ROOT / "results/paired_scans.csv", encoding="utf-8-sig") as f:
     reader = csv.DictReader(f)
     fields = reader.fieldnames
     rows = list(reader)
@@ -57,12 +60,12 @@ for row in rows:
 # 分别保存每种阈值的结果
 suffix = f"{round(threshold * 100):03d}"
 
-with open(f"keyframes_{suffix}.csv", "w", newline="") as f:
+with open(ROOT / f"results/keyframes_{suffix}.csv", "w", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=fields)
     writer.writeheader()
     writer.writerows(keyframes)
 
-with open(f"decisions_{suffix}.csv", "w", newline="") as f:
+with open(ROOT / f"results/decisions_{suffix}.csv", "w", newline="") as f:
     writer = csv.DictWriter(
         f,
         fieldnames=["scan_id", "reference_id", "distance_m", "decision"]

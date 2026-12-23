@@ -2,10 +2,11 @@
 
 **赵雷蒙 · 第 2 组 · 个人提交**
 
-先读[实验报告终稿](team_赵雷蒙_week4_final.md)。本实验为合成数据离线验证，无需 ROS 或实体车。
+先读[实验报告终稿](reports/team_赵雷蒙_week4_final.md)。本实验为合成数据离线验证，无需 ROS 或实体车。
 
 | 路径 | 内容 |
 |---|---|
+| [reports/](reports/) | 实验报告终稿 |
 | [images/](images/) | 房间路线图、两档实际决策图 |
 | [data/](data/) | 原始 odom.csv 与 scans.csv |
 | [code/](code/) | 配对、选帧、验证源代码 |

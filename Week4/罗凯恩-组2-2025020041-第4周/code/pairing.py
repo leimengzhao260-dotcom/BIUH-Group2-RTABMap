@@ -1,13 +1,16 @@
 import csv
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
 
 MAX_DT = 100
 
 # 读取里程计数据
-with open("odom.csv", encoding="utf-8-sig") as f:
+with open(ROOT / "data/odom.csv", encoding="utf-8-sig") as f:
     odom = list(csv.DictReader(f))
 
 # 读取扫描数据，并按时间排序
-with open("scans.csv", encoding="utf-8-sig") as f:
+with open(ROOT / "data/scans.csv", encoding="utf-8-sig") as f:
     scans = list(csv.DictReader(f))
 
 scans.sort(key=lambda s: int(s["t_ms"]))
@@ -59,7 +62,7 @@ for scan in scans:
     print(f'{scan["scan_id"]}: ACCEPT, dt={dt} ms')
 
 # 输出配对结果
-with open("paired_scans.csv", "w", newline="", encoding="utf-8") as f:
+with open(ROOT / "results/paired_scans.csv", "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=fields)
     writer.writeheader()
     writer.writerows(paired)
@@ -67,4 +70,4 @@ with open("paired_scans.csv", "w", newline="", encoding="utf-8") as f:
 print(f"Total scans: {len(scans)}")
 print(f"Accepted: {len(paired)}")
 print(f"Skipped: {len(scans) - len(paired)}")
-print("Saved to paired_scans.csv")
+print("Saved to results/paired_scans.csv")

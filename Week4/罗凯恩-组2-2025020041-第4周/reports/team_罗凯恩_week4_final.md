@@ -12,7 +12,7 @@
 
 本周在 Windows 和 VSCode 中使用 Python 3.14.6 进行离线数据处理。以自行设计的房间、里程计和三束雷达扫描数据为输入，完成时间配对、按位移选帧和两种阈值对照，生成下一周用于投影的 `keyframes.csv`。本次数据为模拟设计值，不是实车测量值。
 
-![Python 环境验证](images/python_version.webp)
+![Python 环境验证](../images/python_version.webp)
 
 ## 2. Task 1：按时间配对
 
@@ -22,7 +22,7 @@
 
 小车从 (1.00, 1.00) 出发，朝向为 0°。沿 +X 方向依次移动 0.20 m、0.10 m、0.20 m，到 (1.50, 1.00) 后原地逆时针旋转 90°，再沿 +Y 方向依次移动 0.20 m、0.10 m、0.20 m，最后到达 (1.50, 1.50)。
 
-![房间坐标系和路线](images/room_route.svg)
+![房间坐标系和路线](../images/room_route.svg)
 
 设计中将相邻的短距离移动与原地转向组合起来，以检验时间差边界、位移边界以及参照帧更新逻辑。雷达与车体原点及轴向重合，左、前、右束分别相对车头为 90°、0°、-90°。
 
@@ -35,18 +35,18 @@
 
 ### 2.2 原始数据
 
-- [odom.csv](odom.csv)：8 条里程计记录，包含毫秒时间戳、平面坐标及角度。
-- [scans.csv](scans.csv)：9 条扫描记录，包含编号、毫秒时间戳和左、前、右测距。
+- [odom.csv](../data/odom.csv)：8 条里程计记录，包含毫秒时间戳、平面坐标及角度。
+- [scans.csv](../data/scans.csv)：9 条扫描记录，包含编号、毫秒时间戳和左、前、右测距。
 
 两张表内的时间戳各自唯一，扫描编号唯一。坐标及测距单位为米，朝向单位为度。
 
-![里程计表](images/odom_data.webp)
+![里程计表](../images/odom_data.webp)
 
 ### 2.3 配对算法与结果
 
-[pairing.py](pairing.py) 按扫描时间升序处理各帧，以绝对时间差为第一排序依据、里程计时刻为第二排序依据，选择最近记录。若绝对时间差大于 100 ms，则跳过该扫描；否则保留对应的双时间戳、时差、位姿和测距。
+[pairing.py](../code/pairing.py) 按扫描时间升序处理各帧，以绝对时间差为第一排序依据、里程计时刻为第二排序依据，选择最近记录。若绝对时间差大于 100 ms，则跳过该扫描；否则保留对应的双时间戳、时差、位姿和测距。
 
-运行命令：`python pairing.py`
+运行命令：`python code/pairing.py`
 
 | 扫描帧 | 扫描时刻/ms | 最近里程计时刻/ms | 绝对时差/ms | 判断 |
 | --- | ---: | ---: | ---: | --- |
@@ -66,11 +66,11 @@
 2. S05 与前一时刻 1600 ms 的时差为 150 ms，与后一时刻 2000 ms 的时差为 250 ms。最小值 150 ms 超过上限，跳过。
 3. S02 与 1200 ms 相差 20 ms，属于普通有效配对，接受。
 
-最终接受 8 条，跳过 1 条，写入 [paired_scans.csv](paired_scans.csv)。
+最终接受 8 条，跳过 1 条，写入 [paired_scans.csv](../results/paired_scans.csv)。
 
-![配对运行统计](images/pairing_result.webp)
+![配对运行统计](../images/pairing_result.webp)
 
-![配对结果](images/paired_scans.webp)
+![配对结果](../images/paired_scans.webp)
 
 ## 3. Task 2：0.50 m 位移关键帧筛选
 
@@ -80,9 +80,9 @@
 
 d = sqrt((x-x_ref)^2 + (y-y_ref)^2)
 
-当 d 达到阈值时保留整行，并将该帧更新为参照。跳过时参照不变。朝向不参与本周筛选，仅作为下一周投影的数据保留。程序见 [keyframe_selection.py](keyframe_selection.py)。
+当 d 达到阈值时保留整行，并将该帧更新为参照。跳过时参照不变。朝向不参与本周筛选，仅作为下一周投影的数据保留。程序见 [keyframe_selection.py](../code/keyframe_selection.py)。
 
-运行命令：`python keyframe_selection.py 0.50`
+运行命令：`python code/keyframe_selection.py 0.50`
 
 ### 3.2 手工核对
 
@@ -91,9 +91,9 @@ d = sqrt((x-x_ref)^2 + (y-y_ref)^2)
 - S06 与 S04 的位置均为 (1.50,1.00)，尽管朝向从 0° 变为 90°，距离仍为 0 m，因此跳过。
 - S07、S08 分别与 S04 相距 0.20 m 和 0.30 m，跳过；S09 与 S04 相距 0.50 m，保留。
 
-结果为 S01、S04、S09 共 3 条，见 [keyframes_050.csv](keyframes_050.csv) 和 [decisions_050.csv](decisions_050.csv)。
+结果为 S01、S04、S09 共 3 条，见 [keyframes_050.csv](../results/keyframes_050.csv) 和 [decisions_050.csv](../results/decisions_050.csv)。
 
-![0.50 m 阈值运行结果](images/keyframes_050.webp)
+![0.50 m 阈值运行结果](../images/keyframes_050.webp)
 
 ## 4. Task 3：0.30 m 阈值复测与对比
 
@@ -101,9 +101,9 @@ d = sqrt((x-x_ref)^2 + (y-y_ref)^2)
 
 重新读取同一份配对表，从 S01 起独立筛选，不沿用 0.50 m 档的参照帧。
 
-运行命令：`python keyframe_selection.py 0.30`
+运行命令：`python code/keyframe_selection.py 0.30`
 
-![0.30 m 阈值运行结果](images/keyframes_030.webp)
+![0.30 m 阈值运行结果](../images/keyframes_030.webp)
 
 ### 4.2 逐帧比较
 
@@ -122,15 +122,15 @@ d = sqrt((x-x_ref)^2 + (y-y_ref)^2)
 
 起初容易认为降低阈值一定会增加关键帧数量，但本例表明，在以最后保留帧为参照的贪心筛选中，参照的变化会同时改变后续帧的距离。本例数量相同，但空间分布及取舍结果不同。
 
-结果见 [comparison.csv](comparison.csv)、[keyframes_030.csv](keyframes_030.csv) 和 [decisions_030.csv](decisions_030.csv)。
+结果见 [comparison.csv](../results/comparison.csv)、[keyframes_030.csv](../results/keyframes_030.csv) 和 [decisions_030.csv](../results/decisions_030.csv)。
 
 ### 4.3 调整与精度复测
 
 理论上等于 0.30 m 的坐标差可能因二进制浮点表示而略小于阈值。为保证边界判断的一致性，选帧条件除了直接比较 d>=threshold，还使用 math.isclose(d, threshold, rel_tol=0, abs_tol=1e-9)。
 
-编写 [precision_test.py](precision_test.py)，通过独立测试 0.7-0.4 复查边界判断。
+编写 [precision_test.py](../code/precision_test.py)，通过独立测试 0.7-0.4 复查边界判断。
 
-运行命令：`python precision_test.py`
+运行命令：`python code/precision_test.py`
 
 | 测试项 | 结果 |
 | --- | --- |
@@ -138,7 +138,7 @@ d = sqrt((x-x_ref)^2 + (y-y_ref)^2)
 | 调整前（仅直接比较） | False |
 | 调整后（加入容差） | True |
 
-![独立浮点边界复测](images/precision_test.webp)
+![独立浮点边界复测](../images/precision_test.webp)
 
 调整理由是避免理论上等于位移阈值的记录被误判。这里所展示的是独立的受控精度测试，不是声称原始数据的完整运行曾经失败。实际 0.30 m 档中，S03 在距 S01 为 0.30 m 时被正确保留。
 
@@ -166,28 +166,28 @@ d = sqrt((x-x_ref)^2 + (y-y_ref)^2)
 
 按要求选择 0.30 m 的完整记录，执行：
 
-`Copy-Item keyframes_030.csv keyframes.csv`
+`Copy-Item results/keyframes_030.csv results/keyframes.csv`
 
-最终 [keyframes.csv](keyframes.csv) 含 3 条记录，按时间升序排列，保留表头：
+最终 [keyframes.csv](../results/keyframes.csv) 含 3 条记录，按时间升序排列，保留表头：
 
 scan_id,scan_t_ms,odom_t_ms,dt_ms,x_m,y_m,yaw_deg,r_left_m,r_front_m,r_right_m
 
-![最终关键帧记录](images/final_keyframes.webp)
+![最终关键帧记录](../images/final_keyframes.webp)
 
 下周应按实际 3 条关键帧记录进行投影，而不是预设固定的帧数。本周未执行投影或实车建图。
 
 ## 5. 文件与复现方法
 
-在 Week4 目录的 PowerShell 中按顺序运行：
+在本人作业目录（含 data、code、results、images、reports）打开 PowerShell，按顺序运行：
 
 1. `python --version`
-2. `python pairing.py`
-3. `python keyframe_selection.py 0.50`
-4. `python keyframe_selection.py 0.30`
-5. `python precision_test.py`
-6. `Copy-Item keyframes_030.csv keyframes.csv`
+2. `python code/pairing.py`
+3. `python code/keyframe_selection.py 0.50`
+4. `python code/keyframe_selection.py 0.30`
+5. `python code/precision_test.py`
+6. `Copy-Item results/keyframes_030.csv results/keyframes.csv`
 
-原始 CSV、配对与筛选源代码、完整结果、两档判断记录和对照表均保存在本目录，场地图与实验照片保存在 images 子目录。comparison.csv 为两档逐帧结果的汇总对照表。
+组库收件副本按材料类型整理：原始 CSV 在 data/，源码在 code/，配对、选帧结果与对照表在 results/，场地图与实验图片在 images/，报告在 reports/。仅调整路径，实验数据与结论保持不变。
 
 ## 6. 实验总结与思考
 
