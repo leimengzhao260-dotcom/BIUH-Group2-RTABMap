@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="350" viewBox="0 0 1100 350"><rect width="100%" height="100%" fill="white"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<text x="34" y="40" font-size="25" fill="#16324a" text-anchor="start" font-weight="700">02   同一张配对表，两次独立选帧</text>
+<text x="1060" y="40" font-size="16" fill="#51657a" text-anchor="end" font-weight="400">横向按扫描顺序排列，间隔不代表时间</text>
+<text x="380" y="85" font-size="17" fill="#51657a" text-anchor="middle" font-weight="400">向东平移</text>
+<path d="M160 97 L600 97" stroke="#b9cbd9" stroke-width="2"/>
+<text x="630" y="85" font-size="17" fill="#51657a" text-anchor="middle" font-weight="400">左转</text>
+<path d="M610 97 L650 97" stroke="#b9cbd9" stroke-width="2"/>
+<text x="855" y="85" font-size="17" fill="#51657a" text-anchor="middle" font-weight="400">向北平移</text>
+<path d="M660 97 L1050 97" stroke="#b9cbd9" stroke-width="2"/>
+<text x="180" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S01</text>
+<text x="230" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S02</text>
+<text x="280" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S03</text>
+<text x="330" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S04</text>
+<text x="380" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S05</text>
+<text x="430" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S06</text>
+<text x="480" y="128" font-size="16" fill="#bd461e" text-anchor="middle" font-weight="400">S07</text>
+<text x="530" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S08</text>
+<text x="580" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S09</text>
+<text x="630" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S10</text>
+<text x="680" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S11</text>
+<text x="730" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S12</text>
+<text x="780" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S13</text>
+<text x="830" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S14</text>
+<text x="880" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S15</text>
+<text x="930" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S16</text>
+<text x="980" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S17</text>
+<text x="1030" y="128" font-size="16" fill="#16324a" text-anchor="middle" font-weight="400">S18</text>
+<text x="26" y="183" font-size="20" fill="#1856b4" text-anchor="start" font-weight="700">0.50 m</text>
+<text x="133" y="182" font-size="15" fill="#1856b4" text-anchor="middle" font-weight="400">5 帧</text>
+<path d="M180 176 L1030 176" stroke="#dce5ed" stroke-width="2"/>
+<circle cx="180" cy="176" r="11" fill="#1856b4"/>
+<circle cx="230" cy="176" r="7" fill="#51657a"/>
+<circle cx="230" cy="176" r="5" fill="white"/>
+<circle cx="280" cy="176" r="7" fill="#51657a"/>
+<circle cx="280" cy="176" r="5" fill="white"/>
+<circle cx="330" cy="176" r="7" fill="#51657a"/>
+<circle cx="330" cy="176" r="5" fill="white"/>
+<circle cx="380" cy="176" r="11" fill="#1856b4"/>
+<circle cx="430" cy="176" r="7" fill="#51657a"/>
+<circle cx="430" cy="176" r="5" fill="white"/>
+<path d="M473 169 L487 183" stroke="#bd461e" stroke-width="3"/>
+<path d="M473 183 L487 169" stroke="#bd461e" stroke-width="3"/>
+<circle cx="530" cy="176" r="7" fill="#51657a"/>
+<circle cx="530" cy="176" r="5" fill="white"/>
+<circle cx="580" cy="176" r="11" fill="#1856b4"/>
+<circle cx="630" cy="176" r="7" fill="#51657a"/>
+<circle cx="630" cy="176" r="5" fill="white"/>
+<circle cx="680" cy="176" r="7" fill="#51657a"/>
+<circle cx="680" cy="176" r="5" fill="white"/>
+<circle cx="730" cy="176" r="7" fill="#51657a"/>
+<circle cx="730" cy="176" r="5" fill="white"/>
+<circle cx="780" cy="176" r="11" fill="#1856b4"/>
+<circle cx="830" cy="176" r="7" fill="#51657a"/>
+<circle cx="830" cy="176" r="5" fill="white"/>
+<circle cx="880" cy="176" r="7" fill="#51657a"/>
+<circle cx="880" cy="176" r="5" fill="white"/>
+<circle cx="930" cy="176" r="11" fill="#1856b4"/>
+<circle cx="980" cy="176" r="7" fill="#51657a"/>
+<circle cx="980" cy="176" r="5" fill="white"/>
+<circle cx="1030" cy="176" r="7" fill="#51657a"/>
+<circle cx="1030" cy="176" r="5" fill="white"/>
+<text x="26" y="254" font-size="20" fill="#007360" text-anchor="start" font-weight="700">0.30 m</text>
+<text x="133" y="253" font-size="15" fill="#007360" text-anchor="middle" font-weight="400">8 帧</text>
+<path d="M180 247 L1030 247" stroke="#dce5ed" stroke-width="2"/>
+<circle cx="180" cy="247" r="11" fill="#007360"/>
+<circle cx="230" cy="247" r="7" fill="#51657a"/>
+<circle cx="230" cy="247" r="5" fill="white"/>
+<circle cx="280" cy="247" r="7" fill="#51657a"/>
+<circle cx="280" cy="247" r="5" fill="white"/>
+<circle cx="330" cy="247" r="11" fill="#007360"/>
+<circle cx="380" cy="247" r="7" fill="#51657a"/>
+<circle cx="380" cy="247" r="5" fill="white"/>
+<circle cx="430" cy="247" r="11" fill="#007360"/>
+<path d="M473 240 L487 254" stroke="#bd461e" stroke-width="3"/>
+<path d="M473 254 L487 240" stroke="#bd461e" stroke-width="3"/>
+<circle cx="530" cy="247" r="7" fill="#51657a"/>
+<circle cx="530" cy="247" r="5" fill="white"/>
+<circle cx="580" cy="247" r="11" fill="#007360"/>
+<circle cx="630" cy="247" r="7" fill="#51657a"/>
+<circle cx="630" cy="247" r="5" fill="white"/>
+<circle cx="680" cy="247" r="7" fill="#51657a"/>
+<circle cx="680" cy="247" r="5" fill="white"/>
+<circle cx="730" cy="247" r="11" fill="#007360"/>
+<circle cx="780" cy="247" r="7" fill="#51657a"/>
+<circle cx="780" cy="247" r="5" fill="white"/>
+<circle cx="830" cy="247" r="11" fill="#007360"/>
+<circle cx="880" cy="247" r="7" fill="#51657a"/>
+<circle cx="880" cy="247" r="5" fill="white"/>
+<circle cx="930" cy="247" r="11" fill="#007360"/>
+<circle cx="980" cy="247" r="7" fill="#51657a"/>
+<circle cx="980" cy="247" r="5" fill="white"/>
+<circle cx="1030" cy="247" r="11" fill="#007360"/>
+<circle cx="43" cy="309" r="9" fill="#1856b4"/>
+<circle cx="65" cy="309" r="9" fill="#007360"/>
+<text x="85" y="315" font-size="17" fill="#16324a" text-anchor="start" font-weight="400">保留</text>
+<circle cx="182" cy="309" r="7" fill="#51657a"/>
+<circle cx="182" cy="309" r="5" fill="white"/>
+<text x="200" y="315" font-size="17" fill="#16324a" text-anchor="start" font-weight="400">已配对，位移不足</text>
+<text x="402" y="316" font-size="25" fill="#bd461e" text-anchor="middle" font-weight="400">×</text>
+<text x="422" y="315" font-size="17" fill="#16324a" text-anchor="start" font-weight="400">时差超限</text>
+<text x="1060" y="315" font-size="17" fill="#16324a" text-anchor="end" font-weight="700">S05、S13 仅在 0.50 m 档保留</text>
+</g></svg>
