@@ -28,7 +28,7 @@ x 轴向右，y 轴向上。小车的初始位置为 (1,1)，初始朝向为 0°
 
 选择这条路线的原因是，它同时包含连续小步平移、原地转向和转向后的平移，可以检查选帧程序是否正确更新参照位置。
 
-![矩形房间与小车运动路线](images/room_route.png)
+![矩形房间与小车运动路线](../imgs/room_route.png)
 
 图 1 房间坐标系与小车运动路线。
 
@@ -121,7 +121,7 @@ python3 pair_scans.py
 
 输出文件为 paired_scans.csv。该文件保存扫描编号、扫描时间、里程计时间、绝对时间差、位置、朝向和三束测距。
 
-![时间配对结果](images/week4_pairing.png)
+![时间配对结果](../imgs/week4_pairing.png)
 
 图 2 时间配对结果。S02 的时间差为 50 ms，S10 因时间差为 200 ms 被跳过。
 
@@ -222,7 +222,7 @@ python3 select_keyframes.py
 
 两档逐帧判断结果分别保存在 `selection_0.50.csv` 和 `selection_0.30.csv`。
 
-![关键帧选取结果](images/week4_selection.png)
+![关键帧选取结果](../imgs/week4_selection.png)
 
 图3 运行选帧程序后，0.50 m 保留4帧，0.30 m 保留5帧。
 
@@ -359,7 +359,7 @@ False True
 S09 与参照帧 S07 的理论距离也为 0.30 m，
 因此 S09 同样被保留。
 
-![边界精度测试](images/week4_terminal.png)
+![边界精度测试](../imgs/week4_terminal.png)
 
 图4 Python 浮点数边界比较测试，使用 math.isclose 判断距离是否接近阈值。
 
