@@ -33,7 +33,7 @@ ax.set_ylabel('y (m)')
 ax.set_title('Room 4m x 3m, origin (0,0), route')
 ax.legend(loc='upper right')
 
-out = os.path.expanduser('~/Week4/figures/room_route.png')
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'room_route.png')
 plt.tight_layout()
 plt.savefig(out, dpi=150)
 print('saved:', out)

@@ -1,5 +1,7 @@
 # Week4 实验报告：扫描配对与关键帧选取
 
+**个人 GitHub Week4 直达链接：** https://github.com/Tianjr472/work_2025010007/tree/main/%E7%94%B0%E4%BD%B3%E7%9D%BF-%E7%BB%842-2025010007-%E7%AC%AC4%E5%91%A8
+
 ## 1. 实验任务
 
 本周实训围绕“基于小车的 RTAB-Map 建图与自主导航”项目 2 的输入准备阶段展开，包含三个子任务：
@@ -11,7 +13,7 @@
 ## 2. 实现过程（含主要步骤与截图）
 
 ### 2.1 目录与运行环境
-Ubuntu 20.04，Python 3.8.10，matplotlib 3.1.2。建立 `Week4/{data,code,results,figures}` 目录结构。
+Ubuntu 20.04，Python 3.8.10，matplotlib 3.1.2。原实验建立 `Week4/{data,code,results,figures}` 目录结构。组库收件副本将输入、结果与脚本放在 `code/`，仅将脚本文件路径改为脚本所在目录，算法与原有数据、结果均不变。复现配对与选帧：从本作业根目录依次运行 `python code/pair_scans.py`、`python code/select_keyframes.py`、`python code/select_keyframes_030.py`。
 
 ![目录结构](../imgs/step1.png)
 
@@ -29,14 +31,14 @@ Ubuntu 20.04，Python 3.8.10，matplotlib 3.1.2。建立 `Week4/{data,code,resul
 ![场地图与路线](../imgs/room.png)
 
 ### 2.3 生成两张原表
-运行 `code/gen_tables.py` 生成 `data/odom.csv`（15 行）和 `data/scans.csv`（16 行）。安排了两类特殊情形：
+运行 `code/gen_tables.py` 生成 `code/odom.csv`（15 行）和 `code/scans.csv`（16 行）。安排了两类特殊情形：
 - **等时差**：scan_id=3 的 t=1500ms，到 odom 1400ms 和 1600ms 时差均为 100ms，取较早的 1400ms。
 - **超限**：scan_id=16 的 t=3950ms，距最近 odom 3800ms 时差 150ms > 100ms，应跳过。
 
 ![两张原表](../imgs/step2.png)
 
 ### 2.4 任务1：扫描与里程计时间配对
-运行 `code/pair_scans.py`，对每帧扫描按 `(abs(dt), odom_t)` 找最小里程计，`dt <= 100ms` 才写入 `results/paired_scans.csv`（15 行），超限的 scan_id=16 进入 skipped 列表并打印原因。
+运行 `code/pair_scans.py`，对每帧扫描按 `(abs(dt), odom_t)` 找最小里程计，`dt <= 100ms` 才写入 `code/paired_scans.csv`（15 行），超限的 scan_id=16 进入 skipped 列表并打印原因。
 
 ![配对代码运行与结果](../imgs/step3.png)
 
@@ -46,7 +48,7 @@ Ubuntu 20.04，Python 3.8.10，matplotlib 3.1.2。建立 `Week4/{data,code,resul
 - 超限：scan_id=16，scan_t=3950，最近 3800，dt=150 > 100，跳过。
 
 ### 2.5 任务2：0.50m 位移阈值选关键帧
-运行 `code/select_keyframes.py`，保留第一条有效配对 scan_id=1，之后与最后保留帧比较平面距离（`math.hypot`），达到 0.50m 保留整行并更新参照。输出逐帧记录 `results/selection_050.csv` 和关键帧 `results/keyframes_050.csv`。
+运行 `code/select_keyframes.py`，保留第一条有效配对 scan_id=1，之后与最后保留帧比较平面距离（`math.hypot`），达到 0.50m 保留整行并更新参照。输出逐帧记录 `code/selection_050.csv` 和关键帧 `code/keyframes_050.csv`。
 - 恰好达到阈值：scan_id=6 到参照 1 距离 0.500m，保留。
 - 原地转向段 scan_id=8/9/10 相对参照 6 距离仅 0.100m，均跳过（说明原地转向不触发新参照是正确的）。
 - 结果保留 3 帧：scan_id = 1, 6, 15。
@@ -56,7 +58,7 @@ Ubuntu 20.04，Python 3.8.10，matplotlib 3.1.2。建立 `Week4/{data,code,resul
 ### 2.6 任务3：0.30m 阈值对照、回查与建图输入
 运行 `code/select_keyframes_030.py`，从同一份 `paired_scans.csv` 首行重新开始，阈值改 0.30m。
 - 恰好等于阈值：scan_id=4、7、13 距各自参照均为 0.300m，均保留。
-- 结果保留 4 帧：scan_id = 1, 4, 7, 13，写入 `results/keyframes.csv`（完整 10 列表头，排序与配对表一致）。
+- 结果保留 4 帧：scan_id = 1, 4, 7, 13，写入 `code/keyframes.csv`（完整 10 列表头，排序与配对表一致）。
 
 ![0.30m 选帧与 keyframes.csv](../imgs/step5.png)
 
@@ -68,8 +70,8 @@ Ubuntu 20.04，Python 3.8.10，matplotlib 3.1.2。建立 `Week4/{data,code,resul
 | 0.30m | 4 | 1, 4, 7, 13 | (1.0,1.0) → (1.3,1.0) → (1.6,1.0) → (1.6,1.3) | 阈值小，保留更密；转向段仍全跳过 |
 
 **回查过程**：
-- **保留记录 scan_id=4（0.30m 档）**：对应 `data/scans.csv` 第 4 条（t=1630），`data/odom.csv` 中 t=1600 那行（x=1.30, y=1.00, yaw=0.0），参照帧为 scan_id=1，距离 0.300m，达到阈值保留。
-- **已配对但跳过记录 scan_id=2**：对应 `data/scans.csv` 第 2 条（t=1230），`data/odom.csv` 中 t=1200 那行（x=1.10, y=1.00, yaw=0.0），参照帧为 scan_id=1，距离 0.100m < 0.30m，跳过。
+- **保留记录 scan_id=4（0.30m 档）**：对应 `code/scans.csv` 第 4 条（t=1630），`code/odom.csv` 中 t=1600 那行（x=1.30, y=1.00, yaw=0.0），参照帧为 scan_id=1，距离 0.300m，达到阈值保留。
+- **已配对但跳过记录 scan_id=2**：对应 `code/scans.csv` 第 2 条（t=1230），`code/odom.csv` 中 t=1200 那行（x=1.10, y=1.00, yaw=0.0），参照帧为 scan_id=1，距离 0.100m < 0.30m，跳过。
 - 另：scan_id=16 在配对阶段因 dt=150ms 超限已跳过。
 
 **位移边界精度说明**：比较时使用 `d >= THRESH or math.isclose(d, THRESH, abs_tol=1e-9)`，避免 0.1m 累加产生的浮点误差影响“恰好等于阈值”的判断。

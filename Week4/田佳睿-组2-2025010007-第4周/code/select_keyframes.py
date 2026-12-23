@@ -26,8 +26,8 @@ def dist(a, b):
     return math.hypot(a['x_m'] - b['x_m'], a['y_m'] - b['y_m'])
 
 def main():
-    base = os.path.expanduser('~/Week4')
-    rows = read_paired(os.path.join(base, 'results/paired_scans.csv'))
+    base = os.path.dirname(os.path.abspath(__file__))
+    rows = read_paired(os.path.join(base, 'paired_scans.csv'))
 
     kept = []
     log = []
@@ -51,7 +51,7 @@ def main():
             log.append((r['scan_id'], ref['scan_id'], d, 'SKIP'))
 
     # 写逐帧记录
-    log_path = os.path.join(base, 'results/selection_050.csv')
+    log_path = os.path.join(base, 'selection_050.csv')
     with open(log_path, 'w', newline='') as f:
         w = csv.writer(f)
         w.writerow(['scan_id', 'ref_scan_id', 'dist_m', 'decision'])
@@ -59,7 +59,7 @@ def main():
             w.writerow([sid, refid, f"{d:.3f}", dec])
 
     # 写关键帧
-    kf_path = os.path.join(base, 'results/keyframes_050.csv')
+    kf_path = os.path.join(base, 'keyframes_050.csv')
     fields = ['scan_id','scan_t_ms','odom_t_ms','dt_ms','x_m','y_m','yaw_deg','r_left_m','r_front_m','r_right_m']
     with open(kf_path, 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=fields)

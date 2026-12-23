@@ -1,0 +1,12 @@
+scan_id,reference_scan_id,distance_m,threshold_m,decision
+S01,,,0.50,keep_first
+S02,S01,0.120000,0.50,skip
+S03,S01,0.260000,0.50,skip
+S04,S01,0.300000,0.50,skip
+S05,S01,0.500000,0.50,keep
+S06,S05,0.000000,0.50,skip
+S07,S05,0.000000,0.50,skip
+S08,S05,0.100000,0.50,skip
+S09,S05,0.300000,0.50,skip
+S10,S05,0.500000,0.50,keep
+S11,S10,0.300000,0.50,skip

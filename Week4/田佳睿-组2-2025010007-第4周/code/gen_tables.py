@@ -37,10 +37,10 @@ def make_pose_list():
     return poses
 
 def main():
-    base = os.path.expanduser('~/Week4')
+    base = os.path.dirname(os.path.abspath(__file__))
     poses = make_pose_list()
 
-    odom_path = os.path.join(base, 'data/odom.csv')
+    odom_path = os.path.join(base, 'odom.csv')
     with open(odom_path, 'w', newline='') as f:
         w = csv.writer(f)
         w.writerow(['t_ms', 'x_m', 'y_m', 'yaw_deg'])
@@ -70,7 +70,7 @@ def main():
     rr = ray_to_wall(x, y, yaw - 90.0)
     scans.append((scan_id, st_out, rl, rf, rr))
 
-    scans_path = os.path.join(base, 'data/scans.csv')
+    scans_path = os.path.join(base, 'scans.csv')
     with open(scans_path, 'w', newline='') as f:
         w = csv.writer(f)
         w.writerow(['scan_id', 't_ms', 'r_left_m', 'r_front_m', 'r_right_m'])

@@ -38,14 +38,14 @@ def find_nearest_odom(scan_t, odom_list):
     return best, dt
 
 def main():
-    base = os.path.expanduser('~/Week4')
-    odom = read_odom(os.path.join(base, 'data/odom.csv'))
-    scans = read_scans(os.path.join(base, 'data/scans.csv'))
+    base = os.path.dirname(os.path.abspath(__file__))
+    odom = read_odom(os.path.join(base, 'odom.csv'))
+    scans = read_scans(os.path.join(base, 'scans.csv'))
 
     # 按扫描时间升序
     scans_sorted = sorted(scans, key=lambda s: s['t_ms'])
 
-    out_path = os.path.join(base, 'results/paired_scans.csv')
+    out_path = os.path.join(base, 'paired_scans.csv')
     skipped = []
 
     with open(out_path, 'w', newline='') as f:

@@ -1,7 +1,7 @@
 # Week4 实验报告
 
-## 本人当周目录：https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week4/%E9%BB%84%E4%BF%8A%E7%A8%8B-%E7%BB%842-2025020088-%E7%AC%AC4%E5%91%A8
-## Github仓库地址：https://github.com/ACEtrigger01/G2-huang-juncheng-2025020088
+## 组库收件副本：https://github.com/leimengzhao260-dotcom/BIUH-Group2-RTABMap/tree/main/Week4/%E9%BB%84%E4%BF%8A%E7%A8%8B-%E7%BB%842-2025020088-%E7%AC%AC4%E5%91%A8
+## 个人 GitHub Week4 直达链接：https://github.com/ACEtrigger01/G2-huang-juncheng-2025020088/tree/main/week4_report
 
 ## 1. 实验任务
 

@@ -1,6 +1,6 @@
 # Week4 实验报告：扫描配对与关键帧选取
 
-[个人 GitHub 仓库](https://github.com/Jelena10000/Week4)
+[个人 GitHub Week4 直达链接](https://github.com/Jelena10000/Week4/tree/main/Week4)
 
 ## 1. 实验目标
 
