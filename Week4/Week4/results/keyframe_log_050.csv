@@ -1,0 +1,20 @@
+current_scan_id,current_scan_t_ms,ref_scan_id,ref_scan_t_ms,distance_m,threshold_m,decision,reason
+2,1350,2,1350,0.000000000,0.50,KEEP,first valid pair
+3,1500,2,1350,0.100000000,0.50,SKIP,skip: distance < threshold
+4,1600,2,1350,0.200000000,0.50,SKIP,skip: distance < threshold
+5,1700,2,1350,0.300000000,0.50,SKIP,skip: distance < threshold
+6,1800,2,1350,0.400000000,0.50,SKIP,skip: distance < threshold
+7,1900,2,1350,0.500000000,0.50,KEEP,keep: distance >= threshold (incl. boundary tolerance)
+8,2000,7,1900,0.100000000,0.50,SKIP,skip: distance < threshold
+9,2100,7,1900,0.200000000,0.50,SKIP,skip: distance < threshold
+10,2200,7,1900,0.300000000,0.50,SKIP,skip: distance < threshold
+11,2300,7,1900,0.400000000,0.50,SKIP,skip: distance < threshold
+12,2400,7,1900,0.500000000,0.50,KEEP,keep: distance >= threshold (incl. boundary tolerance)
+13,2500,12,2400,0.100000000,0.50,SKIP,skip: distance < threshold
+14,2600,12,2400,0.100000000,0.50,SKIP,skip: distance < threshold
+15,2900,12,2400,0.100000000,0.50,SKIP,skip: distance < threshold
+16,3000,12,2400,0.141421356,0.50,SKIP,skip: distance < threshold
+17,3100,12,2400,0.223606798,0.50,SKIP,skip: distance < threshold
+18,3200,12,2400,0.316227766,0.50,SKIP,skip: distance < threshold
+19,3300,12,2400,0.412310563,0.50,SKIP,skip: distance < threshold
+20,3400,12,2400,0.509901951,0.50,KEEP,keep: distance >= threshold (incl. boundary tolerance)
