@@ -1,0 +1,73 @@
+import csv
+import math
+import os
+
+THRESH = 0.30
+
+def read_paired(path):
+    rows = []
+    with open(path, newline='') as f:
+        for r in csv.DictReader(f):
+            rows.append({
+                'scan_id': int(r['scan_id']),
+                'scan_t_ms': int(r['scan_t_ms']),
+                'odom_t_ms': int(r['odom_t_ms']),
+                'dt_ms': int(r['dt_ms']),
+                'x_m': float(r['x_m']),
+                'y_m': float(r['y_m']),
+                'yaw_deg': float(r['yaw_deg']),
+                'r_left_m': float(r['r_left_m']),
+                'r_front_m': float(r['r_front_m']),
+                'r_right_m': float(r['r_right_m']),
+            })
+    return rows
+
+def dist(a, b):
+    return math.hypot(a['x_m'] - b['x_m'], a['y_m'] - b['y_m'])
+
+def main():
+    base = os.path.dirname(os.path.abspath(__file__))
+    rows = read_paired(os.path.join(base, 'paired_scans.csv'))
+
+    kept = []
+    log = []
+    ref = None
+
+    for r in rows:
+        if ref is None:
+            kept.append(r)
+            ref = r
+            log.append((r['scan_id'], '-', 0.0, 'KEEP(first)'))
+            continue
+
+        d = dist(r, ref)
+        keep = d >= THRESH or math.isclose(d, THRESH, abs_tol=1e-9)
+        if keep:
+            log.append((r['scan_id'], ref['scan_id'], d, 'KEEP'))
+            kept.append(r)
+            ref = r
+        else:
+            log.append((r['scan_id'], ref['scan_id'], d, 'SKIP'))
+
+    log_path = os.path.join(base, 'selection_030.csv')
+    with open(log_path, 'w', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(['scan_id', 'ref_scan_id', 'dist_m', 'decision'])
+        for sid, refid, d, dec in log:
+            w.writerow([sid, refid, f"{d:.3f}", dec])
+
+    # 任务3要求的 keyframes.csv（完整表头）
+    kf_path = os.path.join(base, 'keyframes.csv')
+    fields = ['scan_id','scan_t_ms','odom_t_ms','dt_ms','x_m','y_m','yaw_deg','r_left_m','r_front_m','r_right_m']
+    with open(kf_path, 'w', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        for r in kept:
+            w.writerow(r)
+
+    print('Wrote:', log_path)
+    print('Wrote:', kf_path)
+    print(f'Total paired: {len(rows)}, kept(0.30): {len(kept)}')
+
+if __name__ == '__main__':
+    main()
