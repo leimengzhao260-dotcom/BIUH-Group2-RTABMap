@@ -1,6 +1,0 @@
-$ python3 code/verify.py
-PASS pairing: input reversal, scan ordering, 100 ms tie, 101 ms omission
-PASS geometry: all 36 ranges independently intersect the fixed room walls
-PASS references: accumulation, pure turn, fresh threshold runs
-PASS boundary retest: S04 skip -> keep at 0.30 m; S05 kept at exactly 0.50 m
-PASS exports: exact header, source row completeness, and ordered subset

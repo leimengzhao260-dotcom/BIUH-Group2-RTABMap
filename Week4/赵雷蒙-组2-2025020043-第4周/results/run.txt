@@ -1,8 +1,0 @@
-$ python3 --version
-Python 3.12.16
-$ python3 code/week4.py
-Paired 11/12 scans; skipped 1
-0.50 m: 3 keyframes: S01, S05, S10
-0.30 m: 4 keyframes: S01, S04, S09, S11
-Before (naive float): S01, S05, S09, S11
-Boundary S04: skip -> keep; float difference = 0.29999999999999982

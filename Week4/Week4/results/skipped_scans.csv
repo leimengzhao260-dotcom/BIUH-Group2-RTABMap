@@ -1,2 +1,0 @@
-scan_id,scan_t_ms,nearest_odom_t_ms,dt_ms,reason
-1,1150,1000,150,nearest |dt|=150 ms > 100 ms
