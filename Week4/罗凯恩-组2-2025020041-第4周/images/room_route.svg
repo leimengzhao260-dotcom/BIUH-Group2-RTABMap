@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510">
+  <rect width="1000" height="510" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8"
+      refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, sans-serif" fill="#263238">
+    <text x="310" y="28" text-anchor="middle" font-size="19" font-weight="bold">
+      Room layout (6 m x 4 m)
+    </text>
+    <rect x="70" y="55" width="480" height="320"
+      fill="#f3f6fa" stroke="#263238" stroke-width="3"/>
+    <g stroke="#cbd5e1" stroke-dasharray="4 5">
+      <path d="M150 55V375 M230 55V375 M310 55V375 M390 55V375 M470 55V375"/>
+      <path d="M70 135H550 M70 215H550 M70 295H550"/>
+    </g>
+    <g font-size="13" text-anchor="middle">
+      <text x="70" y="396">0</text>
+      <text x="150" y="396">1</text>
+      <text x="230" y="396">2</text>
+      <text x="310" y="396">3</text>
+      <text x="390" y="396">4</text>
+      <text x="470" y="396">5</text>
+      <text x="550" y="396">6</text>
+      <text x="52" y="299">1</text>
+      <text x="52" y="219">2</text>
+      <text x="52" y="139">3</text>
+      <text x="52" y="59">4</text>
+    </g>
+    <path d="M70 375H580 M70 375V40" stroke="#263238" stroke-width="1.5" fill="none"/>
+    <text x="576" y="395" font-size="13">+X / m</text>
+    <text x="48" y="45" font-size="13">+Y</text>
+    <path d="M150 295H190V255" stroke="#15803d"
+      stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <circle cx="150" cy="295" r="5" fill="#2563eb"/>
+    <text x="98" y="322" font-size="13">Start (1,1)</text>
+    <path d="M190 295H270" stroke="#d97706" fill="none"/>
+    <text x="275" y="300" font-size="13">Turn 90 degrees</text>
+    <path d="M190 255H270" stroke="#15803d" fill="none"/>
+    <text x="275" y="259" font-size="13">End (1.5,1.5)</text>
+    <text x="805" y="28" text-anchor="middle" font-size="19" font-weight="bold">
+      Enlarged travel route
+    </text>
+    <rect x="640" y="55" width="330" height="320"
+      rx="8" fill="#f3f6fa" stroke="#cbd5e1"/>
+    <path d="M670 340H920V90" stroke="#15803d"
+      stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <g fill="#2563eb">
+      <circle cx="670" cy="340" r="6"/>
+      <circle cx="770" cy="340" r="6"/>
+      <circle cx="820" cy="340" r="6"/>
+      <circle cx="920" cy="240" r="6"/>
+      <circle cx="920" cy="190" r="6"/>
+      <circle cx="920" cy="90" r="6"/>
+    </g>
+    <circle cx="920" cy="340" r="7" fill="#d97706"/>
+    <g font-size="13">
+      <text x="655" y="361">S01</text>
+      <text x="755" y="361">S02</text>
+      <text x="805" y="361">S03</text>
+      <text x="850" y="326">S04 / S06</text>
+      <text x="930" y="244">S07</text>
+      <text x="930" y="194">S08</text>
+      <text x="930" y="94">S09</text>
+      <text x="680" y="315">Heading: 0 degrees</text>
+      <text x="755" y="165">Heading: 90 degrees</text>
+    </g>
+    <text x="70" y="440" font-size="15">Origin: (0,0). Walls: x=0, x=6, y=0, y=4.</text>
+    <text x="70" y="465" font-size="15">Travel: +X, rotate in place by 90 degrees, then +Y.</text>
+  </g>
+</svg>

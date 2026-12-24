@@ -1,0 +1,11 @@
+scan_id,ref_id,distance_m,decision
+S00,,0.0,keep
+S01,S00,0.25,skip
+S02,S00,0.25,skip
+S03,S00,0.5,keep
+S04,S03,0.25,skip
+S05,S03,0.5,keep
+S06,S05,0.0,skip
+S07,S05,0.3,keep
+S08,S07,0.2,skip
+S09,S07,0.3,keep
