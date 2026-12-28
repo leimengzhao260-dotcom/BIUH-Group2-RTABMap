@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720">
+<rect width="1000" height="720" fill="#f7fbff"/>
+<text x="35" y="40" font-family="Arial" font-size="22" font-weight="bold" fill="#163b60">Scan S09 | 6 x 4 m room</text>
+<text x="35" y="65" font-family="Arial" font-size="14">Yaw 90 deg | blue left / red forward / green right</text>
+<path d="M110.2127659574468,635.0 L110.2127659574468,95.0" stroke="#d9e3ec"/><text x="110.2127659574468" y="654.0" font-size="12">0m</text>
+<path d="M225.10638297872345,635.0 L225.10638297872345,95.0" stroke="#d9e3ec"/><text x="225.10638297872345" y="654.0" font-size="12">1m</text>
+<path d="M340.00000000000006,635.0 L340.00000000000006,95.0" stroke="#d9e3ec"/><text x="340.00000000000006" y="654.0" font-size="12">2m</text>
+<path d="M454.89361702127667,635.0 L454.89361702127667,95.0" stroke="#d9e3ec"/><text x="454.89361702127667" y="654.0" font-size="12">3m</text>
+<path d="M569.7872340425532,635.0 L569.7872340425532,95.0" stroke="#d9e3ec"/><text x="569.7872340425532" y="654.0" font-size="12">4m</text>
+<path d="M684.6808510638298,635.0 L684.6808510638298,95.0" stroke="#d9e3ec"/><text x="684.6808510638298" y="654.0" font-size="12">5m</text>
+<path d="M799.5744680851064,635.0 L799.5744680851064,95.0" stroke="#d9e3ec"/><text x="799.5744680851064" y="654.0" font-size="12">6m</text>
+<path d="M70.0,594.7872340425532 L839.7872340425532,594.7872340425532" stroke="#d9e3ec"/><text x="24.0" y="598.7872340425532" font-size="12">0m</text>
+<path d="M70.0,479.89361702127655 L839.7872340425532,479.89361702127655" stroke="#d9e3ec"/><text x="24.0" y="483.89361702127655" font-size="12">1m</text>
+<path d="M70.0,364.99999999999994 L839.7872340425532,364.99999999999994" stroke="#d9e3ec"/><text x="24.0" y="368.99999999999994" font-size="12">2m</text>
+<path d="M70.0,250.10638297872333 L839.7872340425532,250.10638297872333" stroke="#d9e3ec"/><text x="24.0" y="254.10638297872333" font-size="12">3m</text>
+<path d="M70.0,135.21276595744678 L839.7872340425532,135.21276595744678" stroke="#d9e3ec"/><text x="24.0" y="139.21276595744678" font-size="12">4m</text>
+<path d="M110.21,594.79 L799.57,594.79" fill="none" stroke="#555" stroke-width="2.2"/>
+<path d="M799.57,594.79 L799.57,135.21" fill="none" stroke="#555" stroke-width="2.2"/>
+<path d="M799.57,135.21 L110.21,135.21" fill="none" stroke="#555" stroke-width="2.2"/>
+<path d="M110.21,135.21 L110.21,594.79" fill="none" stroke="#555" stroke-width="2.2"/>
+<path d="M397.45,445.43 L397.45,416.70" fill="none" stroke="#172b4d" stroke-width="2.2"/>
+<path d="M397.45,445.43 L110.21,445.43" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<path d="M397.45,445.43 L397.45,135.21" fill="none" stroke="#ef4444" stroke-width="2.2"/>
+<path d="M397.45,445.43 L799.57,445.43" fill="none" stroke="#059669" stroke-width="2.2"/>
+<g fill="#324f67" opacity=".65">
+<circle cx="110.21" cy="445.43" r="2.1"/>
+<circle cx="397.45" cy="135.21" r="2.1"/>
+<circle cx="799.57" cy="445.43" r="2.1"/>
+</g>
+<circle cx="397.44680851063833" cy="445.4255319148936" r="5" fill="#163b60"/><text x="404.44680851063833" y="440.4255319148936" font-family="Arial" font-size="12" fill="#163b60">S09</text>
+<rect x="40" y="675" width="14" height="14" fill="#324f67"/><text x="59" y="687" font-size="13">wall hits</text>
+</svg>

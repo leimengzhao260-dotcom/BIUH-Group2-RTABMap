@@ -1,0 +1,1 @@
+PASS: 12 wall-check rows, 582 log rows, 40 keyframes, 20620 points, 39 pairs twice, real bag SHA unchanged, 49 relative links, 3 PNG screenshots.
