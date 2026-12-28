@@ -1,0 +1,14 @@
+Week5 Task3 single-variable retest summary
+before: gate=0.10 m (result\icp_before_gate_0.10\constraints.csv)
+after : gate=0.20 m (result\icp_retest_gate_0.20\constraints.csv)
+config keys that differ between runs: ['gate_m'] (only the nearest-neighbour gate)
+same adjacent pairs compared: 39
+accepted before/after: 39/36
+decision changed: 3 pairs -> K017->K018, K018->K019, K024->K025
+retest rejected: K017->K018 (rmse_m 0.062444 > 0.0600), K018->K019 (rmse_m 0.071951 > 0.0600), K024->K025 (rmse_m 0.065365 > 0.0600)
+overlap median before/after = 0.909427/0.955357; mean delta = +0.047740; min/max delta = +0.004016/+0.130526
+RMSE median before/after m = 0.030699449/0.042482215; mean delta = +0.012186962; min/max delta = +0.001568793/+0.027978941
+pairs with larger overlap after: 39/39; larger RMSE after: 39/39
+largest RMSE increase: K024->K025 0.037385572 -> 0.065364513 m (overlap 0.791579 -> 0.922105, reject)
+largest overlap increase: K024->K025 0.791579 -> 0.922105 (RMSE 0.037385572 -> 0.065364513 m)
+largest final translation difference: K024->K025 14.258 mm; largest final yaw difference: K018->K019 0.3177 deg

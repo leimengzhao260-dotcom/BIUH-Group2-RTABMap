@@ -1,0 +1,8 @@
+Week5 Task1 projection summary
+room: 8.000 m x 6.000 m, +x right, +y up
+input keyframes: 24 rows (week4_keyframes_030.csv)
+output beams: 72 rows = 24 keyframes x 3 beams
+max |deviation| = 0.000000000 m; all hits on wall segment = True
+wall hit counts: x=0=10, x=8=24, y=0=14, y=6=24
+direction counts: left=24, front=24, right=24
+hand-check rows: S041-left (before turn), S046-left (after turn)

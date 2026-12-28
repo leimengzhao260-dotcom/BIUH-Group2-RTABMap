@@ -1,0 +1,14 @@
+{
+  "name": "week4_room",
+  "width_m": 8.0,
+  "height_m": 6.0,
+  "origin": "O(0,0) at bottom-left, +x right, +y up, yaw counter-clockwise from +x",
+  "walls": [
+    {"id": "x=0", "axis": "x", "value": 0.0, "from_m": 0.0, "to_m": 6.0},
+    {"id": "x=8", "axis": "x", "value": 8.0, "from_m": 0.0, "to_m": 6.0},
+    {"id": "y=0", "axis": "y", "value": 0.0, "from_m": 0.0, "to_m": 8.0},
+    {"id": "y=6", "axis": "y", "value": 6.0, "from_m": 0.0, "to_m": 8.0}
+  ],
+  "beam_offsets_deg": {"left": 90.0, "front": 0.0, "right": -90.0},
+  "source": "Week4 report: room 8 m x 6 m, lidar and base origins/axes coincide, ranges are exact"
+}

@@ -1,0 +1,16 @@
+{
+  "file_name": "week5_laser.bag",
+  "format": "ROSBAG V2.0, 13 LZ4-compressed chunks",
+  "size_bytes": 1886850,
+  "sha256": "961d101ee025b1b41d6717b5cdd83a2308a0ecc31eb4096bd0c472318b8fcea8",
+  "shared_location": "课程共享目录/项目2_Week5/week5_laser.bag（本工作区：E:\\DSH\\项目2_Week5\\week5_laser.bag）",
+  "local_placement": "放在 week5_report/../../项目2_Week5/week5_laser.bag，或运行时用 --bag 指定路径 / 设置环境变量 WEEK5_BAG",
+  "effective_period_local_utc8": {
+    "scan_header_stamps": "2026-12-16 11:07:52.815484350 - 11:08:50.882429200",
+    "odom_header_stamps": "2026-12-16 11:07:52.885207120 - 11:08:51.041182165",
+    "laser_tf_stamps": "2026-12-16 11:07:52.955944459 - 11:08:51.092033655",
+    "bag_receive_times": "2026-12-16 11:07:52.883329130 - 11:08:51.053028805"
+  },
+  "topics": ["/tf_static", "/odom", "/tf", "/scan"],
+  "note": "录包不包含采集人、场地名称、人工标注的回访段字段；这些元数据不参与坐标计算，报告中按缺失记录，未编造。"
+}

@@ -1,0 +1,50 @@
+PASS: Task1 input has 24 Week4 0.30 m keyframes
+PASS: Task1 table rows = 72 = 3 x 24 keyframes
+PASS: Task1 columns keep scan id, direction, start/end, target wall and deviation
+PASS: Task1 every keyframe contributes exactly left/front/right
+PASS: Task1 all 72 hits deviate from target wall by <=1e-8 m (max 0.000e+00 m)
+PASS: Task1 every hit lies on its target wall segment
+PASS: Task1 predicted first-hit wall range equals measured range for all rows
+PASS: Task1 S041-left hand check hits y=6 at (4.9, 6.0)
+PASS: Task1 S046-left hand check hits x=0 at (0.0, 1.3)
+PASS: Task2 /scan is sensor_msgs/LaserScan with 582 messages
+PASS: Task2 /odom is nav_msgs/Odometry with 5540 messages
+PASS: Task2 /tf and /tf_static are tf2_msgs/TFMessage
+PASS: Task2 /tf has 5540+1446+582 messages and /tf_static has 3 latched transforms
+PASS: Task2 extrinsic raw frame names keep the recorded leading slashes
+PASS: Task2 extrinsic normalized chain is base_link -> laser_frame
+PASS: Task2 extrinsic comes from 1446 constant dynamic /tf messages
+PASS: Task2 extrinsic translation = (0.19, 0.0, 0.25) m
+PASS: Task2 extrinsic planar yaw = 0.06 rad
+PASS: Task2 laser edge is dynamic, constant, and bracketed at 580/582 scan stamps
+PASS: Task2 static edges all have parent base_link and are not the laser extrinsic
+PASS: Task2 frame log has one row for each of 582 scans
+PASS: Task2 keyframe table has 40 real keyframes
+PASS: Task2 every scan has nearest odom |dt| <= 100 ms
+PASS: Task2 maximum |dt| is 69.722770 ms at first scan
+PASS: Task2 no exact nearest-time ties occurred
+PASS: Task2 normalized TF lookup succeeds for 580 scans; first 2 are skipped for missing extrinsic
+PASS: Task2 first two scans (seq 18931, 18932) are the missing-transform frames
+PASS: Task2 first valid frame is scan 18933 and becomes K001
+PASS: Task2 range filtering: 304361 valid, 277639 below min (all 0.0), 0 above max, 0 non-finite
+PASS: Task2 keyframe decisions replay exactly: first valid kept, later >=0.30 m from last kept
+PASS: Task2 skip reasons are only missing transform (2) and displacement <0.30 m (540)
+PASS: Task2 scans_manifest lists 40 rereadable keyframe scan files
+PASS: Task2 the 40 saved scan files contain all 20620 valid beams of the keyframes with original beam indices
+PASS: Task2 reread scan coordinates match the recorded extrinsic (max error 1.016e-09 m)
+PASS: Task2 spot check recomputes K001 beam 103 from raw range to the saved base coordinates
+PASS: Task3 candidate rows = 39 = 40 keyframes - 1 for baseline, retest and comparison
+PASS: Task3 baseline gate 0.10 m accepts all 39 edges
+PASS: Task3 baseline rows satisfy convergence, correspondence, overlap, RMSE and correction limits
+PASS: Task3 gate is 0.1000 m before and 0.2000 m after
+PASS: Task3 retest reuses identical odometry initial guesses
+PASS: Task3 retest rejects exactly K017->K018, K018->K019, K024->K025
+PASS: Task3 all three retest rejections are due to RMSE exceeding 0.06 m
+PASS: Task3 retest changes every pair: overlap and RMSE both increase for 39/39 edges
+PASS: Task3 retest comparison flags exactly the decision changes
+PASS: Task3 rejection test table has 39 rows explicitly marked SYNTHETIC perturbed-initial copy
+PASS: Task3 synthetic bad-initial copy rejects all 39 edges with a non-empty reason
+PASS: Task3 synthetic test leaves original data/constraints untouched (input copy hash equals original)
+PASS: all 10 top-level report figures exist
+PASS: all 39 baseline per-pair initial-vs-registered overlay figures exist
+ALL CHECKS PASSED

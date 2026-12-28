@@ -1,0 +1,12 @@
+Week5 Task3 SYNTHETIC perturbed-initial rejection test
+perturbation applied to every adjacent pair's odom initial guess: dx=+0.60 m, dy=+0.00 m, dyaw=+0.30 rad (+17.189 deg)
+point clouds, extrinsic, odometry and original constraint table are unchanged; rows here are a separate synthetic copy and must NOT be used by Week6
+candidate edges=39; rejected=39; accepted=0
+rejection reason categories (one row can trigger several): insufficient_correspondences=39, correspondences=39, overlap=39, rmse_m=17
+iterations min/median/max = 1/1/1
+sample rejected reasons:
+  K001->K002: insufficient_correspondences: 47 < 100; correspondences 47 < 100; overlap 0.0869 < 0.60
+  K002->K003: insufficient_correspondences: 37 < 100; correspondences 37 < 100; overlap 0.0673 < 0.60
+  K003->K004: insufficient_correspondences: 31 < 100; correspondences 31 < 100; overlap 0.0550 < 0.60; rmse_m 0.071190 > 0.0600
+  K004->K005: insufficient_correspondences: 16 < 100; correspondences 16 < 100; overlap 0.0282 < 0.60; rmse_m 0.072880 > 0.0600
+  K005->K006: insufficient_correspondences: 35 < 100; correspondences 35 < 100; overlap 0.0611 < 0.60

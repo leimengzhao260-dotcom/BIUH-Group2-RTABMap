@@ -1,0 +1,11 @@
+Week5 Task3 retest ICP (only gate changed to 0.20 m)
+input keyframes=40; candidate adjacent edges=39 (keyframes - 1)
+nearest-neighbour gate = 0.2000 m (only this value changes in the retest)
+max_iter=50, stop when |dt|<1e-06 m AND |dyaw|<1e-07 rad
+acceptance: converged; correspondences>=100; overlap>=0.60; RMSE<=0.0600 m; |correction from initial| translation<=0.15 m and yaw<=5.000 deg
+RESULT: accepted=36 rejected=3 total=39
+iterations min/median/max = 5/12/24; converged=39/39
+overlap ratio min/median/max = 0.806452/0.955357/0.990177
+RMSE m min/median/max = 0.022643496/0.042482215/0.071950872
+correction from odom initial: translation max=0.045856227 m; yaw max=2.292761468 deg
+rejected edges: K017->K018 [rmse_m 0.062444 > 0.0600], K018->K019 [rmse_m 0.071951 > 0.0600], K024->K025 [rmse_m 0.065365 > 0.0600]

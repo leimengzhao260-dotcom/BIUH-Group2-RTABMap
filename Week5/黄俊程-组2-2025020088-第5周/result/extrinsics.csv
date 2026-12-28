@@ -1,0 +1,2 @@
+parent_raw,child_raw,parent_normalized,child_normalized,source_topic,source_conn_id,publisher,latching,message_count,is_static,constant,tx_m,ty_m,tz_m,qx,qy,qz,qw,yaw_rad,yaw_deg
+/base_link,/laser_frame,base_link,laser_frame,/tf,5,/base_link_to_laser,0,1446,0,1,0.19,0.0,0.25,0.0,0.0,0.029995500202495664,0.9995500337489875,0.06000000000000001,3.43774677078494

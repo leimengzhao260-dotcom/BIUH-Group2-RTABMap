@@ -1,0 +1,20 @@
+Week5 Task2 real-scan summary
+bag: week5_laser.bag, 1886850 bytes, sha256=961d101ee025b1b41d6717b5cdd83a2308a0ecc31eb4096bd0c472318b8fcea8
+chunks=13, connections=8, messages=13693
+topics: /tf_static conn0 tf2_msgs/TFMessage x1 (/ul_link_to_base_link); /tf_static conn1 tf2_msgs/TFMessage x1 (/imu_broadcaster); /tf_static conn2 tf2_msgs/TFMessage x1 (/base_link_to_camera_1); /odom conn3 nav_msgs/Odometry x5540 (/yhs_can_control_node); /tf conn4 tf2_msgs/TFMessage x5540 (/yhs_can_control_node); /tf conn5 tf2_msgs/TFMessage x1446 (/base_link_to_laser); /scan conn6 sensor_msgs/LaserScan x582 (/nvilidar_node); /tf conn7 tf2_msgs/TFMessage x582 (/amcl)
+scan stamps: 2026-12-16 11:07:52.815484350 +08:00 -> 2026-12-16 11:08:50.882429200 +08:00
+odom stamps: 2026-12-16 11:07:52.885207120 +08:00 -> 2026-12-16 11:08:51.041182165 +08:00
+laser tf stamps: 2026-12-16 11:07:52.955944459 +08:00 -> 2026-12-16 11:08:51.092033655 +08:00
+scan: frame_id=laser_frame, n=582, beams=1000, angle=[-3.141592741,3.141592741], inc=0.006289474666, range=[0.001000000,64.000], all_params_identical=True
+scan header-to-bag receive lag: 100.047..128.286 ms; stamp dt 94.962..104.897 ms (mean 99.943)
+odom: frame=odom->base_link, n=5540, header-to-bag lag 0.183..13.242 ms, stamp dt 4.845..16.183 ms
+laser extrinsic: /tf conn=5 publisher=/base_link_to_laser; raw /base_link -> /laser_frame (normalized base_link -> laser_frame); n=1446, constant=True
+extrinsic: t=(0.19,0.0,0.25) m, q=(0.0, 0.0, 0.029995500202495664, 0.9995500337489875), yaw=0.06000000000000001 rad = 3.437746771 deg
+TF lookup at scan stamps: normalized-name lookup ok 580/582; strict raw-name lookup ok 0/582
+pairing: all 582 scans nearest odom within 100 ms = True; |dt| min/max/mean = 0.013561/69.722770/2.765687 ms; ties=0
+ranges: valid=304361, invalid=277639 (all invalid are 0.0 below range_min; below/above/nonfinite counted per scan); valid per scan 409..613
+keyframes kept=40 of 582 scans; threshold=0.30 m
+reason counts: keep_displacement=39, keep_first=1, skip_missing_transform=2, skip_small_displacement=540
+keyframe list: K001=scan 18933, K002=scan 19016, K003=scan 19030, K004=scan 19044, K005=scan 19057, K006=scan 19070, K007=scan 19082, K008=scan 19094, K009=scan 19107, K010=scan 19120, K011=scan 19133, K012=scan 19145, K013=scan 19156, K014=scan 19167, K015=scan 19178, K016=scan 19190, K017=scan 19202, K018=scan 19214, K019=scan 19226, K020=scan 19238, K021=scan 19249, K022=scan 19259, K023=scan 19270, K024=scan 19281, K025=scan 19292, K026=scan 19303, K027=scan 19313, K028=scan 19324, K029=scan 19335, K030=scan 19346, K031=scan 19357, K032=scan 19367, K033=scan 19378, K034=scan 19388, K035=scan 19399, K036=scan 19410, K037=scan 19421, K038=scan 19432, K039=scan 19443, K040=scan 19460
+spot check: K001 scan 18933 beam 103 raw_range=11.885999680 m angle=-2.493776850402 rad -> laser=(-9.477940655,-7.172560862) m -> base=(-8.840789993,-7.727989420) m, saved=(-8.840789993,-7.727989420) m, diff=(-1.137e-10,-4.707e-10) m
+metadata availability: bag has no collector / venue / annotated revisit fields; collector and venue are left missing (not invented); effective period and a trajectory-inferred revisit segment are reported.

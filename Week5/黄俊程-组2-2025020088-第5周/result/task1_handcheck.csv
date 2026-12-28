@@ -1,0 +1,3 @@
+row_no,scan_id,direction,offset_deg,yaw_deg,composite_angle_rad,start_x_m,start_y_m,range_m,hit_x_m,hit_y_m,target_wall,wall_u_m,predicted_wall_range_m,deviation_m,on_wall_segment
+40,S041,left,90,0,1.570796327,4.900000,1.000000,5.000000,4.900000,6.000000,y=6,4.900000,5.000000,0.000000000,1
+43,S046,left,90,90,3.141592654,5.000000,1.300000,5.000000,0.000000,1.300000,x=0,1.300000,5.000000,0.000000000,1
