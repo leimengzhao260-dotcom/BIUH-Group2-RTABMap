@@ -1,0 +1,20 @@
+Scans: 582
+Odometry: 5540
+Keyframes: 40
+Skipped: 542
+Valid beams in retained scans: 20620
+Time threshold: 100000000 ns
+Distance threshold: 0.3 m
+Dynamic TF: interpolate at scan header timestamp; no extrapolation.
+Normalize leading slash only; preserve original frame names in logs.
+Scan header range (ns): 1797390472815484350 to 1797390530882429200
+Reasons:
+  BELOW_DISTANCE: 540
+  DISTANCE_MET: 39
+  FIRST_VALID: 1
+  TF_MISSING_AT_SCAN_TIME: 2
+First retained beam for manual check:
+  R0003, original beam=103, range=11.8859996796 m, theta=-2.4937768504 rad
+  t=[0.19, 0.0, 0.25], q=[0.0, 0.0, 0.029995500202495667, 0.9995500337489875]
+  base point=[-8.840789993113662, -7.727989420470741, 0.25]
+Saved: task2/real_frame_log.csv, real_keyframes.csv, real_scan_points.csv, extrinsics.csv

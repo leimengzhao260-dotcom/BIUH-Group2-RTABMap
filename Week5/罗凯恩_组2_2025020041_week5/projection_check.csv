@@ -1,0 +1,10 @@
+scan_id,beam,angle_deg,start_x_m,start_y_m,end_x_m,end_y_m,range_m,expected_range_m,target_wall,deviation_m,on_wall_segment,result
+S01,left,90.0,1.0,1.0,1.0,4.0,3.0,3.0,y=4,0.0,True,PASS
+S01,front,0.0,1.0,1.0,6.0,1.0,5.0,5.0,x=6,0.0,True,PASS
+S01,right,-90.0,1.0,1.0,1.0,0.0,1.0,1.0,y=0,0.0,True,PASS
+S03,left,90.0,1.3,1.0,1.3,4.0,3.0,3.0,y=4,0.0,True,PASS
+S03,front,0.0,1.3,1.0,6.0,1.0,4.7,4.7,x=6,0.0,True,PASS
+S03,right,-90.0,1.3,1.0,1.3,0.0,1.0,1.0,y=0,0.0,True,PASS
+S08,left,180.0,1.5,1.3,0.0,1.3,1.5,1.5,x=0,0.0,True,PASS
+S08,front,90.0,1.5,1.3,1.5,4.0,2.7,2.7,y=4,0.0,True,PASS
+S08,right,0.0,1.5,1.3,6.0,1.3,4.5,4.5,x=6,0.0,True,PASS

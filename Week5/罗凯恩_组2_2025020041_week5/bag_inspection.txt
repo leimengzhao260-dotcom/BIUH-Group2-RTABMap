@@ -1,0 +1,35 @@
+BAG: week5_laser.bag
+
+TOPICS:
+/scan: 582 messages; sensor_msgs/msg/LaserScan
+/odom: 5540 messages; nav_msgs/msg/Odometry
+/tf: 7568 messages; tf2_msgs/msg/TFMessage
+/tf_static: 3 messages; tf2_msgs/msg/TFMessage
+
+ORIGINAL HEADER TIMESTAMPS (ns):
+/odom: 1797390472885207120 to 1797390531041182165
+/scan: 1797390472815484350 to 1797390530882429200
+Scan frames: ['laser_frame']
+Odom parent/child: [('odom', 'base_link')]
+First scan (ns, beams, angle_min, angle_increment, range_min, range_max): (1797390472815484350, 1000, -3.1415927410125732, 0.006289474666118622, 0.0010000000474974513, 64.0)
+First odom (ns, x, y): (1797390472885207120, -10.146176337819107, -5.192731597147866)
+
+TF EDGES (raw frame names):
+/tf: /base_link -> /laser_frame; count=1446
+  header ns: 1797390472955944459 to 1797390531092033655
+  first xyz=(0.19, 0.0, 0.25); quaternion=(0.0, 0.0, 0.029995500202495664, 0.9995500337489875)
+/tf: map -> odom; count=582
+  header ns: 1797390473815484350 to 1797390531882429200
+  first xyz=(-2.042501464645944, 0.868905217962886, -0.0); quaternion=(0.0, 0.0, -0.7094313053118876, 0.7047745902368157)
+/tf: odom -> base_link; count=5540
+  header ns: 1797390472885207120 to 1797390531041182165
+  first xyz=(-10.146176337819107, -5.192731597147866, 0.0); quaternion=(0.0, 0.0, -0.9999040624664917, 0.013851565363030843)
+/tf_static: base_link -> ascamera_hp60c_ln_1; count=1
+  header ns: 1797388578484199015 to 1797388578484199015
+  first xyz=(0.28, 0.0, 0.2); quaternion=(0.0, 0.0, 0.0, 1.0)
+/tf_static: base_link -> imu_link; count=1
+  header ns: 1797388578419125870 to 1797388578419125870
+  first xyz=(0.0, 0.0, 0.0); quaternion=(0.0, 0.0, 0.0, 1.0)
+/tf_static: base_link -> ul_link; count=1
+  header ns: 1797388578378689715 to 1797388578378689715
+  first xyz=(0.0, 0.0, 0.57); quaternion=(0.0, 0.0, 0.0, 1.0)

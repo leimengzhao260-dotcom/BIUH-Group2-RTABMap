@@ -1,0 +1,21 @@
+Keyframes: 40
+Candidate pairs per run: 39 (N-1)
+Direction: j -> i; source=newer j; target=older i.
+Baseline gate: 0.30 m
+Baseline: {'ACCEPT': 39}
+Retest gate: 0.15 m
+Retest: {'ACCEPT': 39}
+Accept only if converged, matches >= 50, overlap >= 0.50, RMSE <= 0.12 m.
+Convergence: translation <= 0.0001 m and rotation <= 0.0001 rad for 2 updates; max 80.
+Overlap = final in-gate source correspondences / number of source j points.
+RMSE = sqrt(mean(squared final in-gate distances)), unit m.
+First pair: R0003 <- R0086
+baseline: matches=528, overlap=0.975970, RMSE=0.053065 m, ACCEPT
+  initial (x,y,yaw)=(0.302622,0.000069,0.000227)
+  final (x,y,yaw)=(0.304535,0.035303,-0.000593), iterations=13
+retest: matches=512, overlap=0.946396, RMSE=0.036350 m, ACCEPT
+  initial (x,y,yaw)=(0.302622,0.000069,0.000227)
+  final (x,y,yaw)=(0.306152,0.027436,-0.000618), iterations=13
+Separate artificial initial pose test: REJECT; ARTIFICIAL_INITIAL_PLUS_100M_XY;INSUFFICIENT_CORRESPONDENCES;LOW_MATCH_COUNT;LOW_OVERLAP;HIGH_OR_UNDEFINED_RMSE
+Only baseline accepted_edges.csv is the designated Week6 input; rejected candidates remain in constraints.csv.
+Saved: task3/baseline, task3/retest, task3/threshold_comparison.csv
