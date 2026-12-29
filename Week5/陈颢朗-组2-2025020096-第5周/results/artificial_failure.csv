@@ -1,0 +1,2 @@
+i,j,offset_m,init_x,init_y,init_yaw,x,y,yaw,iterations,gate_m,matches,source_count,overlap,rmse_m,decision,reason
+L0272,L0284,200,200.29756292888158,-0.05845924401241866,-0.39378222153973536,200.29756292888158,-0.05845924401241866,-0.39378222153973536,1,0.2,0,493,0.0,,reject,few_matches|low_overlap|not_converged
