@@ -1,0 +1,10 @@
+{
+  "source_kind": "REAL_OR_EXPORTED",
+  "frame_count": 40,
+  "candidate_pairs": 39,
+  "base_threshold_m": 0.2,
+  "alt_threshold_m": 0.5,
+  "constraint_csv": "/home/lenovo/Desktop/Week5/task3/results/constraints.csv",
+  "threshold_retest_csv": "/home/lenovo/Desktop/Week5/task3/results_threshold_test/constraints.csv",
+  "note": "Real frames loaded from task2 valid_scans.json (REAL_OR_EXPORTED). Perturbed-initial test skipped: not all base pairs accepted."
+}

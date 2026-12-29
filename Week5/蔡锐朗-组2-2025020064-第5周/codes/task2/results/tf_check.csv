@@ -1,0 +1,7 @@
+source_frame,target_frame,tf_type,parent,child,tx,ty,tyaw,at_scan_stamp_available,status
+ul_link,base_link,static,base_link,ul_link,0.0,0.0,0.0,yes,OK
+imu_link,base_link,static,base_link,imu_link,0.0,0.0,0.0,yes,OK
+ascamera_hp60c_ln_1,base_link,static,base_link,ascamera_hp60c_ln_1,0.28,0.0,0.0,yes,OK
+/laser_frame,/base_link,dynamic,/base_link,/laser_frame,0.19,0.0,0.06000000000000001,nearest<=100ms: 581/582 scans; covered: 580/582,OK
+odom,map,dynamic,map,odom,-2.042501464645944,0.868905217962886,-1.5773819283109354,nearest<=100ms: 572/582 scans; covered: 571/582,OK
+base_link,odom,dynamic,odom,base_link,-10.146176337819107,-5.192731597147866,-3.1138886369063887,nearest<=100ms: 582/582 scans; covered: 581/582,OK

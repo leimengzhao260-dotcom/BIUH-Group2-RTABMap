@@ -1,0 +1,16 @@
+{
+  "frame_id": 1,
+  "scan_stamp_sec": 1797390472,
+  "scan_stamp_nsec": 815484350,
+  "raw_beam_index": 105,
+  "beam_angle_rad": -2.481198,
+  "range_m": 11.799,
+  "extrinsic": {
+    "tx": 0.19,
+    "ty": 0.0,
+    "tyaw": 0.06
+  },
+  "vehicle_x_m": -8.677485,
+  "vehicle_y_m": -7.78358,
+  "formula": "vx = tx + r*cos(tyaw + beam_angle); vy = ty + r*sin(tyaw + beam_angle)"
+}

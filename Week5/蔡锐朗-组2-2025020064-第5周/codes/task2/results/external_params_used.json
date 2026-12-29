@@ -1,0 +1,9 @@
+{
+  "laser_frame": "laser_frame",
+  "vehicle_frame": "base_link",
+  "odom_frame": "odom",
+  "tx": 0.19,
+  "ty": 0.0,
+  "tyaw": 0.06,
+  "source": "data/extrinsic.json"
+}

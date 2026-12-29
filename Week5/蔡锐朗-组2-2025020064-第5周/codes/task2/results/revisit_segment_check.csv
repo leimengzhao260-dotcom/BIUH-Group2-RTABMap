@@ -1,0 +1,2 @@
+bag_start_ros,segment_start_s,segment_end_s,scan_count_total,scan_count_segment,keyframes_inside_segment,reference_segment_s,min_pose_distance_m,min_distance_seg_time_s,min_distance_ref_time_s,heading_diff_deg,end_to_start_distance_m,note
+1797390472.88,49.0,58.2,582,91,38@50.008s;39@51.106s;40@52.806s,0.0-9.2,0.5567,55.526,8.594,-2.97,0.651,distance/heading are odometry-pose diagnostics; scan overlay is in odom frame without ICP
