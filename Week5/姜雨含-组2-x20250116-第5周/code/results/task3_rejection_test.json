@@ -1,0 +1,13 @@
+{
+  "note": "Artificial initial-pose disturbance for rejection test",
+  "frame_i": "2",
+  "frame_j": "85",
+  "added_x_m": 100.0,
+  "gate_m": 0.5,
+  "iterations": 0,
+  "correspondences": 0,
+  "overlap": 0.0,
+  "rmse_m": null,
+  "decision": "reject",
+  "reason": "not_converged;too_few_pairs;low_overlap;high_rmse"
+}

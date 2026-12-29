@@ -1,0 +1,16 @@
+scan_id,direction,start_x_m,start_y_m,end_x_m,end_y_m,target_wall,expected_distance_m,measured_distance_m,wall_error_m,on_wall_segment
+S00,left,1.0,1.0,1.0,3.0,top,2.0,2.0,0.0,True
+S00,front,1.0,1.0,4.0,1.0,right,3.0,3.0,0.0,True
+S00,right,1.0,1.0,1.0,0.0,bottom,1.0,1.0,0.0,True
+S03,left,1.5,1.0,1.5,3.0,top,2.0,2.0,0.0,True
+S03,front,1.5,1.0,4.0,1.0,right,2.5,2.5,0.0,True
+S03,right,1.5,1.0,1.5,0.0,bottom,1.0,1.0,0.0,True
+S05,left,2.0,1.0,2.0,3.0,top,2.0,2.0,0.0,True
+S05,front,2.0,1.0,4.0,1.0,right,2.0,2.0,0.0,True
+S05,right,2.0,1.0,2.0,0.0,bottom,1.0,1.0,0.0,True
+S07,left,2.0,1.3,0.0,1.3,left,2.0,2.0,0.0,True
+S07,front,2.0,1.3,2.0,3.0,top,1.7,1.7,0.0,True
+S07,right,2.0,1.3,4.0,1.3,right,2.0,2.0,0.0,True
+S09,left,2.0,1.6,0.0,1.6,left,2.0,2.0,0.0,True
+S09,front,2.0,1.6,2.0,3.0,top,1.4,1.4,0.0,True
+S09,right,2.0,1.6,4.0,1.6,right,2.0,2.0,0.0,True
