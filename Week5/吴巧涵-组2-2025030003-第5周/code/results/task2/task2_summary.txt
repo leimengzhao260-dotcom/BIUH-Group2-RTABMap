@@ -1,0 +1,13 @@
+Week5 Task2 real-scan summary
+bag: week5_laser.bag
+bag record interval: 0.000000000 - 58.169699676 s
+scans: 582; odom: 5540; laser TF messages: 1446; static TF entries: 3
+scan frame: laser_frame; odom frame: odom -> base_link; body frame: base_link
+laser TF at scan time missing for: [18931, 18932]
+keyframes: 40; candidate pairs: 39
+first valid scan: seq=18933 rel_s=0.131729512
+last keyframe: K040 seq=19460 rel_s=52.802827597
+valid processing period: [0.131729512, 57.99910007] s
+pair ties: 0; max |scan-odom dt|: 69.722770 ms
+selected keyframes: ['K001', 'K002', 'K003', 'K004', 'K005', 'K006', 'K007', 'K008', 'K009', 'K010', 'K011', 'K012', 'K013', 'K014', 'K015', 'K016', 'K017', 'K018', 'K019', 'K020', 'K021', 'K022', 'K023', 'K024', 'K025', 'K026', 'K027', 'K028', 'K029', 'K030', 'K031', 'K032', 'K033', 'K034', 'K035', 'K036', 'K037', 'K038', 'K039', 'K040']
+collection: collector/site left blank per teacher reply; revisit windows: 0-10 s and 49-58.2 s

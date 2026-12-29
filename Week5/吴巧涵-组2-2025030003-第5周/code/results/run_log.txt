@@ -1,0 +1,77 @@
+Python: 3.13.7 (v3.13.7:bcee1c32211, Aug 14 2025, 19:10:51) [Clang 16.0.0 (clang-1600.0.26.6)]
+numpy: 2.6.0
+rosbags: 0.11.11
+Pillow: 13.0.0
+
+$ /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/scripts/task1_project.py
+rows 12 expected 12
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task1/task1_beam_checks.csv
+pass count 12
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/imgs/task1_projection.png
+
+$ /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/scripts/task2_scans.py --bag /Users/wuqiaohan/Documents/Week5_shared/week5_laser.bag
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_frame_log.csv rows 582
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_keyframes.csv rows 40
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_extrinsics.csv rows 40
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_points.csv rows 20620
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_raw_scans.csv rows 40000
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_recompute_example.csv rows 1
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_tf_static.csv rows 3
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_revisit_nearest.csv rows 3
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/task2_metadata.json
+Week5 Task2 real-scan summary
+bag: week5_laser.bag
+bag record interval: 0.000000000 - 58.169699676 s
+scans: 582; odom: 5540; laser TF messages: 1446; static TF entries: 3
+scan frame: laser_frame; odom frame: odom -> base_link; body frame: base_link
+laser TF at scan time missing for: [18931, 18932]
+keyframes: 40; candidate pairs: 39
+first valid scan: seq=18933 rel_s=0.131729512
+last keyframe: K040 seq=19460 rel_s=52.802827597
+valid processing period: [0.131729512, 57.99910007] s
+pair ties: 0; max |scan-odom dt|: 69.722770 ms
+selected keyframes: ['K001', 'K002', 'K003', 'K004', 'K005', 'K006', 'K007', 'K008', 'K009', 'K010', 'K011', 'K012', 'K013', 'K014', 'K015', 'K016', 'K017', 'K018', 'K019', 'K020', 'K021', 'K022', 'K023', 'K024', 'K025', 'K026', 'K027', 'K028', 'K029', 'K030', 'K031', 'K032', 'K033', 'K034', 'K035', 'K036', 'K037', 'K038', 'K039', 'K040']
+collection: collector/site left blank per teacher reply; revisit windows: 0-10 s and 49-58.2 s
+
+$ /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/scripts/task2_figures.py
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/imgs/task2_trajectory.png
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/imgs/task2_scan_K001_base.png
+
+$ /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/scripts/task3_register.py
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task3/baseline_gate_030/constraints.csv rows 39
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task3/baseline_gate_030/accepted_edges.csv rows 39
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/imgs/task3_first_pair_initial.png
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/imgs/task3_first_pair_final_gate030.png
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task3/retest_gate_015/constraints.csv rows 39
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task3/retest_gate_015/accepted_edges.csv rows 39
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/imgs/task3_first_pair_final_gate015.png
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task3/task3_gate_comparison.csv rows 39
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task3/task3_artificial_test.csv rows 1
+Week5 Task3 adjacent-keyframe ICP summary
+keyframes: 40; candidate pairs: 39
+direction: j_to_i (new keyframe points transformed into old keyframe frame)
+initial pose: from odometry relative SE2 T_i^-1 T_j
+max iterations: 50; convergence: |delta translation| <= 1e-05 m and |delta yaw| <= 1e-05 rad
+acceptance: converged, inliers >= 100, overlap >= 0.50, RMS <= 0.10 m
+overlap denominator: number of valid points in new frame j (n_new); RMS denominator: inlier correspondences; units: m / m and rad
+baseline gate 0.30 m: accepted 39/39
+retest gate 0.15 m: accepted 39/39
+first pair K001 <- K002:
+  initial: x=0.302622 y=0.000069 yaw=0.000227
+  baseline final: x=0.304535 y=0.035303 yaw=-0.000593, inliers=528, overlap=0.9760, rms=0.0531
+  retest final: x=0.306152 y=0.027436 yaw=-0.000618, inliers=512, overlap=0.9464, rms=0.0364
+artificial test: reject (artificial initial x +100 m; not_converged:too_few_correspondences); inliers=0, iterations=1
+candidate rows check: 39 == keyframes - 1 (39)
+
+$ /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/scripts/groupA_evidence.py
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/groupA_corner_checks.csv
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/imgs/groupA_corner_check.png
+wrote /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/results/task2/groupA_evidence.md
+corner difference (m) 0.041592130854284905
+
+$ /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Users/wuqiaohan/Documents/deepseek-harness/default-workspace/Week5/code/scripts/check_results.py
+PASS: Task1 beams=12, all on target walls, max deviation = 0 m
+PASS: Task2 frames=582, keyframes=40, points=20620, raw beams=40000; first two frames missing TF
+PASS: Task2 max |scan-odom dt| <= 100 ms; keyframe IDs K001-K040
+PASS: Task3 candidate rows=39=40-1; baseline and retest accept 39; artificial test rejects
+PASS: Group A adjacent scans share the same wall corner; image files exist; no bag in repo

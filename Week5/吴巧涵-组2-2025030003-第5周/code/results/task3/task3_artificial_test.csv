@@ -1,0 +1,2 @@
+old_keyframe_id,new_keyframe_id,old_scan_seq,new_scan_seq,old_scan_stamp_ns,new_scan_stamp_ns,direction,gate_m,init_x_m,init_y_m,init_yaw_rad,final_x_m,final_y_m,final_yaw_rad,iterations,converged,stop_reason,inliers,n_old,n_new,overlap,rms_m,decision,reason
+K001,K002,18933,19016,1797390473015058642,1797390481309930127,j_to_i,0.300,100.302621683,0.000068618,0.000227138209,100.302621683,0.000068618,0.000227138209,1,0,too_few_correspondences,0,542,541,0.000000000,,reject,artificial initial x +100 m; not_converged:too_few_correspondences

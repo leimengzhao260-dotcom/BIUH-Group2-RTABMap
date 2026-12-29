@@ -1,0 +1,4 @@
+early_keyframe_id,early_scan_rel_s,late_keyframe_id,late_scan_rel_s,position_distance_m
+K001,0.131729512,K039,51.102655296,0.600668
+K002,8.426600997,K040,52.802827597,0.559792
+K003,9.826619916,K040,52.802827597,0.645092

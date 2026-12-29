@@ -1,0 +1,155 @@
+{
+  "bag_file": "week5_laser.bag",
+  "bag_start_ns": 1797390472883329130,
+  "bag_end_ns": 1797390531053028806,
+  "bag_duration_s": "58.169699676",
+  "topics": [
+    {
+      "topic": "/tf_static",
+      "msgtype": "tf2_msgs/msg/TFMessage",
+      "count": 1,
+      "caller": "/ul_link_to_base_link",
+      "latching": true
+    },
+    {
+      "topic": "/tf_static",
+      "msgtype": "tf2_msgs/msg/TFMessage",
+      "count": 1,
+      "caller": "/imu_broadcaster",
+      "latching": true
+    },
+    {
+      "topic": "/tf_static",
+      "msgtype": "tf2_msgs/msg/TFMessage",
+      "count": 1,
+      "caller": "/base_link_to_camera_1",
+      "latching": true
+    },
+    {
+      "topic": "/odom",
+      "msgtype": "nav_msgs/msg/Odometry",
+      "count": 5540,
+      "caller": "/yhs_can_control_node",
+      "latching": false
+    },
+    {
+      "topic": "/tf",
+      "msgtype": "tf2_msgs/msg/TFMessage",
+      "count": 5540,
+      "caller": "/yhs_can_control_node",
+      "latching": false
+    },
+    {
+      "topic": "/tf",
+      "msgtype": "tf2_msgs/msg/TFMessage",
+      "count": 1446,
+      "caller": "/base_link_to_laser",
+      "latching": false
+    },
+    {
+      "topic": "/scan",
+      "msgtype": "sensor_msgs/msg/LaserScan",
+      "count": 582,
+      "caller": "/nvilidar_node",
+      "latching": false
+    },
+    {
+      "topic": "/tf",
+      "msgtype": "tf2_msgs/msg/TFMessage",
+      "count": 582,
+      "caller": "/amcl",
+      "latching": false
+    }
+  ],
+  "scan": {
+    "count": 582,
+    "first_scan_stamp_ns": 1797390472815484350,
+    "last_scan_stamp_ns": 1797390530882429200,
+    "first_scan_rel_s": "-0.067844780",
+    "last_scan_rel_s": "57.999100070",
+    "frame_id": "laser_frame",
+    "angle_min": -3.1415927410125732,
+    "angle_max": 3.1415927410125732,
+    "angle_increment": 0.006289474666118622,
+    "range_min": 0.0010000000474974513,
+    "range_max": 64.0,
+    "beams": 1000,
+    "valid_beams_min": 409,
+    "valid_beams_max": 613
+  },
+  "odom": {
+    "count": 5540,
+    "frame_id": "odom",
+    "child_frame_id": "base_link",
+    "first_stamp_ns": 1797390472885207120,
+    "last_stamp_ns": 1797390531041182165,
+    "max_abs_pair_dt_ms": 69.72277
+  },
+  "dynamic_tf": {
+    "laser_parent_child": "base_link->laser_frame",
+    "laser_count": 1446,
+    "laser_first_stamp_ns": 1797390472955944459,
+    "laser_last_stamp_ns": 1797390531092033655,
+    "laser_unique_2d_extrinsics": [
+      [
+        0.19,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.029995500202,
+        0.999550033749
+      ]
+    ],
+    "other_chains_counts": {
+      "odom->base_link": 5540,
+      "map->odom": 582
+    }
+  },
+  "static_tf": [
+    {
+      "parent_frame": "base_link",
+      "child_frame": "ul_link",
+      "caller": "/ul_link_to_base_link"
+    },
+    {
+      "parent_frame": "base_link",
+      "child_frame": "imu_link",
+      "caller": "/imu_broadcaster"
+    },
+    {
+      "parent_frame": "base_link",
+      "child_frame": "ascamera_hp60c_ln_1",
+      "caller": "/base_link_to_camera_1"
+    }
+  ],
+  "keyframe_selection": {
+    "first_valid_scan_seq": 18933,
+    "first_valid_scan_rel_s": "0.131729512",
+    "last_keyframe_scan_rel_s": "52.802827597",
+    "threshold_m": 0.3,
+    "pair_max_dt_ms": 100,
+    "tf_lookup_max_age_ms": 100,
+    "keyframes": 40,
+    "candidate_pairs": 39,
+    "missing_laser_tf_scan_seqs": [
+      18931,
+      18932
+    ],
+    "pair_tie_count": 0,
+    "valid_processing_period_s": [
+      0.131729512,
+      57.99910007
+    ],
+    "revisit_windows_s": [
+      [
+        0.0,
+        10.0
+      ],
+      [
+        49.0,
+        58.2
+      ]
+    ]
+  }
+}

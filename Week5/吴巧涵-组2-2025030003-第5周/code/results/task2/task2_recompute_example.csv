@@ -1,0 +1,2 @@
+keyframe_id,scan_seq,beam_index,beam_angle_rad,range_m,origin_base_x_m,origin_base_y_m,hit_laser_x_m,hit_laser_y_m,hit_base_x_m,hit_base_y_m
+K001,18933,500,0.003144592047,4.474999905,0.190000000,0.000000000,4.474977779,0.014072026,4.656081420,0.282384300

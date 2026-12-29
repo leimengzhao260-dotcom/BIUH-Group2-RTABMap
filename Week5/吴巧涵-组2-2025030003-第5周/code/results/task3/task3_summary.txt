@@ -1,0 +1,15 @@
+Week5 Task3 adjacent-keyframe ICP summary
+keyframes: 40; candidate pairs: 39
+direction: j_to_i (new keyframe points transformed into old keyframe frame)
+initial pose: from odometry relative SE2 T_i^-1 T_j
+max iterations: 50; convergence: |delta translation| <= 1e-05 m and |delta yaw| <= 1e-05 rad
+acceptance: converged, inliers >= 100, overlap >= 0.50, RMS <= 0.10 m
+overlap denominator: number of valid points in new frame j (n_new); RMS denominator: inlier correspondences; units: m / m and rad
+baseline gate 0.30 m: accepted 39/39
+retest gate 0.15 m: accepted 39/39
+first pair K001 <- K002:
+  initial: x=0.302622 y=0.000069 yaw=0.000227
+  baseline final: x=0.304535 y=0.035303 yaw=-0.000593, inliers=528, overlap=0.9760, rms=0.0531
+  retest final: x=0.306152 y=0.027436 yaw=-0.000618, inliers=512, overlap=0.9464, rms=0.0364
+artificial test: reject (artificial initial x +100 m; not_converged:too_few_correspondences); inliers=0, iterations=1
+candidate rows check: 39 == keyframes - 1 (39)
