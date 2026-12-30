@@ -1,0 +1,17 @@
+bag_record_start_ns=1797390472883329130
+bag_record_end_ns=1797390531053028805
+scan_count=582
+odom_count=5540
+topic_counts={'/tf_static': 3, '/odom': 5540, '/tf': 7568, '/scan': 582}
+topic_types={'/tf_static': 'tf2_msgs/TFMessage', '/odom': 'nav_msgs/Odometry', '/tf': 'tf2_msgs/TFMessage', '/scan': 'sensor_msgs/LaserScan'}
+scan_frame=laser_frame
+scan_angle_min_rad=-3.1415927410125732
+scan_angle_increment_rad=0.006289474666118622
+scan_range_min_m=0.0010000000474974513
+scan_range_max_m=64.0
+laser_tf_count=1446
+laser_tf_first_ns=1797390472955944459
+laser_tf_last_ns=1797390531092033655
+tf_static=[('base_link', 'ul_link', 0.0, 0.0, 0.57, 0.0), ('base_link', 'imu_link', 0.0, 0.0, 0.0, 0.0), ('base_link', 'ascamera_hp60c_ln_1', 0.28, 0.0, 0.2, 0.0)]
+kept_keyframes=40
+first_scan_stamp_ns=1797390472815484350

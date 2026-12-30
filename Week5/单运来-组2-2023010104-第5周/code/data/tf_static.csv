@@ -1,0 +1,4 @@
+topic,parent,child,stamp_ns,x_m,y_m,z_m,qx,qy,qz,qw,yaw_rad
+/tf_static,base_link,ul_link,1797388578378689715,0.0,0.0,0.57,0.0,0.0,0.0,1.0,0.0
+/tf_static,base_link,imu_link,1797388578419125870,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+/tf_static,base_link,ascamera_hp60c_ln_1,1797388578484199015,0.28,0.0,0.2,0.0,0.0,0.0,1.0,0.0

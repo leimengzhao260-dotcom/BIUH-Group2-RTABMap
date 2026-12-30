@@ -1,0 +1,37 @@
+Task1 rows 15 expected 15 max wall error 0.0
+ICP keyframes 40 candidate constraints 39 accepted 39 rejected 0
+baseline [('B0003', 'B0086', 'accept', 'accepted', 538, '0.073545310'), ('B0086', 'B0100', 'accept', 'accepted', 544, '0.039793155'), ('B0100', 'B0114', 'accept', 'accepted', 563, '0.052146326'), ('B0114', 'B0127', 'accept', 'accepted', 568, '0.050525507'), ('B0127', 'B0140', 'accept', 'accepted', 573, '0.064568971'), ('B0140', 'B0152', 'accept', 'accepted', 556, '0.047996029'), ('B0152', 'B0164', 'accept', 'accepted', 561, '0.047266095'), ('B0164', 'B0177', 'accept', 'accepted', 538, '0.053423804'), ('B0177', 'B0190', 'accept', 'accepted', 526, '0.070943055'), ('B0190', 'B0203', 'accept', 'accepted', 547, '0.046501340'), ('B0203', 'B0215', 'accept', 'accepted', 555, '0.064279180'), ('B0215', 'B0226', 'accept', 'accepted', 568, '0.047621702'), ('B0226', 'B0237', 'accept', 'accepted', 574, '0.064035074'), ('B0237', 'B0248', 'accept', 'accepted', 561, '0.053673498'), ('B0248', 'B0260', 'accept', 'accepted', 513, '0.071150144'), ('B0260', 'B0272', 'accept', 'accepted', 459, '0.070068257'), ('B0272', 'B0284', 'accept', 'accepted', 461, '0.081661689'), ('B0284', 'B0296', 'accept', 'accepted', 402, '0.098391972'), ('B0296', 'B0308', 'accept', 'accepted', 465, '0.061004347'), ('B0308', 'B0319', 'accept', 'accepted', 463, '0.071205062'), ('B0319', 'B0329', 'accept', 'accepted', 431, '0.074727789'), ('B0329', 'B0340', 'accept', 'accepted', 446, '0.077251405'), ('B0340', 'B0351', 'accept', 'accepted', 462, '0.073269714'), ('B0351', 'B0362', 'accept', 'accepted', 461, '0.094849612'), ('B0362', 'B0373', 'accept', 'accepted', 385, '0.078997022'), ('B0373', 'B0383', 'accept', 'accepted', 426, '0.088667774'), ('B0383', 'B0394', 'accept', 'accepted', 435, '0.076222693'), ('B0394', 'B0405', 'accept', 'accepted', 429, '0.062628724'), ('B0405', 'B0416', 'accept', 'accepted', 442, '0.067629698'), ('B0416', 'B0427', 'accept', 'accepted', 478, '0.074035959'), ('B0427', 'B0437', 'accept', 'accepted', 455, '0.060345285'), ('B0437', 'B0448', 'accept', 'accepted', 484, '0.054440679'), ('B0448', 'B0458', 'accept', 'accepted', 504, '0.051187906'), ('B0458', 'B0469', 'accept', 'accepted', 505, '0.030783733'), ('B0469', 'B0480', 'accept', 'accepted', 495, '0.040777682'), ('B0480', 'B0491', 'accept', 'accepted', 490, '0.062372272'), ('B0491', 'B0502', 'accept', 'accepted', 478, '0.052492264'), ('B0502', 'B0513', 'accept', 'accepted', 491, '0.059854800'), ('B0513', 'B0530', 'accept', 'accepted', 543, '0.051865643')]
+retest frames 40 candidate 39 accepted 39 rejected 0 matches 19199 mean overlap 0.955136358974359 mean rmse 0.05193915115384614
+perturbed-copy test: B0003 B0086 init +10.0 m x matches 41 decision reject: did_not_meet_convergence_and_quality_gates
+test_exact_translation_threshold_is_retained (test_week5.Week5Tests) ... ok
+test_icp_converges_for_identical_cloud (test_week5.Week5Tests) ... ok
+test_icp_perturbed_copy_has_no_matches_and_is_rejectable (test_week5.Week5Tests) ... ok
+test_nearest_scan_odom_100ms_boundary_acceptance (test_week5.Week5Tests) ... ok
+test_nearest_tie_chooses_earlier_stamp (test_week5.Week5Tests) ... ok
+test_nonfinite_and_outside_range_rejected (test_week5.Week5Tests) ... ok
+test_original_beam_index_angle_uses_radian_increment (test_week5.Week5Tests) ... ok
+test_over_100ms_is_over_limit (test_week5.Week5Tests) ... ok
+test_range_endpoints_are_inclusive (test_week5.Week5Tests) ... ok
+test_real_candidate_count_is_keyframe_count_minus_one (test_week5.Week5Tests) ... ok
+test_rigid_svd_recovers_known_transform (test_week5.Week5Tests) ... ok
+test_tf_interpolation_and_yaw_shortest_arc (test_week5.Week5Tests) ... ok
+test_tf_outside_bracket_is_missing (test_week5.Week5Tests) ... ok
+test_transform_then_inverse_round_trip (test_week5.Week5Tests) ... ok
+test_week4_project_has_three_rows_per_keyframe_and_zero_wall_error (test_week5.Week5Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.002s
+
+OK
+saved /home/shanyunlai/桌面/Autonomous_Driving_New_Project/Submissions/Week5/imgs/c_group_start_0_10s.png scans 101 t_last 9.993575009 valid_ranges 54364
+
+真实 bag 提取复核（最终代码）：
+source /opt/ros/noetic/setup.bash
+python3 extract_bag.py ../../Week05/Task02/input_private/week5_laser.bag --out data
+结果：582 /scan，5540 /odom，/tf 7568 个 transform，/tf_static 3 个；雷达动态 TF 1446 条；40 个关键帧；dt 最大 69.722770 ms；Task1 投影 15 行，最大墙距误差 0 m。
+
+最终测试：python3 -m unittest discover -s . -p 'test_week5.py' -v
+结果：Ran 15 tests; OK。
+配准单变量复测：baseline gate 0.50 m 与 retest gate 0.30 m；各自 39/39 接受，0 拒绝；候选行数=40-1。人为扰动副本 +10 m x：41 对应、RMSE 0.225402026 m，按 RMSE 门限拒绝；原始扫描和里程计未改。
+C 组图由审计 CSV 生成：101 帧、0–9.993575009 s、54364 个合法距离。
+配准叠合图按首/中/末三对代表性约束紧凑显示；全量 39 对仍完整保留在 CSV。

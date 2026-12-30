@@ -1,0 +1,2 @@
+old_scan_id,new_scan_id,copy_only,translation_perturbation_x_m,original_initial_x_m,perturbed_initial_x_m,gate_m,iterations,converged,correspondences,rmse_m,decision,reason
+B0003,B0086,true,10.0,0.302621683,10.302621683,0.50,11,true,41,0.225402026,reject,did_not_meet_convergence_and_quality_gates
