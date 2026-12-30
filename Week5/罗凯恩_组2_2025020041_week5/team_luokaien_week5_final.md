@@ -4,7 +4,7 @@
 - 姓名：罗凯恩
 - 小组：第 2 组
 - 主题：从关键帧得到相邻扫描约束
-- 个人仓库：[Week5 实验成果](https://github.com/undoe4862kkkrzt/work_2025020041/tree/main/Week5)
+- 个人仓库：[Week5 实验成果](https://github.com/undoe4862kkkrzt/work_2025020041/tree/main/%E7%BD%97%E5%87%AF%E6%81%A9_%E7%BB%842_2025020041_week5)
 
 ## 一、本周目标与输入
 
