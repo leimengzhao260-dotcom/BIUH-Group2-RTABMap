@@ -61,6 +61,7 @@ python code/verify_outputs.py
 | `perturb_test.py` | 条件满足时的拒绝逻辑测试：只对**副本**的里程计初值人为加 `dx=+0.60 m, dy=0, dyaw=+0.30 rad` | `result/perturb_test/` 全部带 SYNTHETIC 标记 |
 | `make_figures.py` | 生成报告引用的 10 张主图 + 39 张逐边叠合图 | `images/` |
 | `verify_outputs.py` | 自动核对行数、原因、选择回放、重读点云坐标、约束判定等 | `result/validation.txt` |
+| `start_segment_crosscheck.py` | 补充材料：实车录包 0–10 s 起点段的扫描/里程计交叉核对 | `start_0_10s_crosscheck/`（逐帧日志、事件表、指标表、4 张图、README） |
 
 ## 任务3 的关键约定
 

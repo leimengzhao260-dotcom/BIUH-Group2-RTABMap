@@ -1,0 +1,20 @@
+Week5 real-bag start segment cross-check, t=0 at first /scan stamp
+t0=1797390472.815484350 (2026-12-16 11:07:52.815484350 +08:00)
+window t=0..10.000 s -> absolute 2026-12-16 11:08:02.815484350 +08:00
+scans in window=101 (seq 18931..19031), first t_rel=0.000000000s, last t_rel=9.993575009s
+odom rows in window=946 (seq 180409..181354)
+last exact-zero-pose odom: t+5.392446565s seq180916
+first nonzero-displacement odom: t+5.403571521s seq180917 disp=0.000100125m
+first nonzero-twist odom: t+5.382414105s seq180915
+last stationary-pose scan: t+5.396392190s seq18985
+K001 scan18933 t+0.199574292s cum=0.000000000m yaw=-178.412708deg
+K002 scan19016 t+8.494445777s cum=0.302621691m from_last=0.302621691m yaw=-178.399694deg
+K003 scan19030 t+9.894464696s cum=0.611089291m from_last=0.308467602m yaw=-178.400562deg
+last scan in window scan19031 t+9.993575009s cum=0.631935379m from_last=0.020846087m decision=skip
+keyframe yaw range K001..K003 = -178.412708..-178.399694 deg (span 0.013014 deg)
+stationary_control       old=K001 new=scan18985 corr=497/523 overlap=0.950287 rmse=0.018763742 transform_source=identity：两者最近里程计位姿相同
+moving_no_compensation   old=K001 new=K002 corr=162/541 overlap=0.299445 rmse=0.041855402 transform_source=none：直接把 base_K002 点当 base_K001
+moving_odom_init_K001_K002 old=K001 new=K002 corr=493/541 overlap=0.911275 rmse=0.032606039 transform_source=odom initial：两帧最近里程计相对位姿
+moving_icp_final_K001_K002 old=K001 new=K002 corr=492/541 overlap=0.909427 rmse=0.028062290 transform_source=ICP final (gate 0.10 m)：Task3 K001->K002
+moving_odom_init_K002_K003 old=K002 new=K003 corr=526/550 overlap=0.956364 rmse=0.032410609 transform_source=odom initial：两帧最近里程计相对位姿
+moving_icp_final_K002_K003 old=K002 new=K003 corr=530/550 overlap=0.963636 rmse=0.027596522 transform_source=ICP final (gate 0.10 m)：Task3 K002->K003
