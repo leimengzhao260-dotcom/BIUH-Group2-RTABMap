@@ -1,0 +1,19 @@
+item,value
+/scan 条数,582
+/odom 条数,5540
+/scan frame_id,laser_frame
+/odom frame_id -> child,odom->base_link
+束数 / angle_min / angle_increment,1000 / -3.1415927 / 0.006289475
+最后一束角 (rad),3.1415925
+range_min / range_max (m),0.0010 / 64.0
+非有限读数,0
+低于 range_min 的读数（均为 0）,277639
+高于 range_max 的读数,0
+每帧合法束 min/mean/max,409 / 523.0 / 613
+扫描-里程计配对时差 max (ms),69.723
+配对超时帧数,0
+缺变换帧数,2
+无有效束帧数,0
+关键帧数 (0.30 m),40
+关键帧点数合计,20620
+有效时段（扫描原戳相对录包起点）,0.129 ~ 57.997 s

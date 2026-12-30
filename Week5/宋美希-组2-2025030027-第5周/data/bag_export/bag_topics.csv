@@ -1,0 +1,5 @@
+topic,msg_type,publishers,message_count,connections
+/odom,nav_msgs/Odometry,/yhs_can_control_node,5540,1
+/scan,sensor_msgs/LaserScan,/nvilidar_node,582,1
+/tf,tf2_msgs/TFMessage,/amcl;/base_link_to_laser;/yhs_can_control_node,7568,3
+/tf_static,tf2_msgs/TFMessage,/base_link_to_camera_1;/imu_broadcaster;/ul_link_to_base_link,3,3

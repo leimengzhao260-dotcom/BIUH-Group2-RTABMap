@@ -1,0 +1,6 @@
+关键帧 1 = scan_idx 85，原束号 500
+angle = -3.1415927 + 500 × 0.006289475 = 0.003145 rad
+range = 4.1740 m  →  laser_frame: x = r·cos = 4.1740, y = r·sin = 0.0131
+外参 base_link<-laser_frame: t = (0.19, 0.00), yaw = 0.0600 rad
+base_link: x = 0.19 + cos·4.1740 − sin·0.0131 = 4.3557; y = 0.00 + sin·4.1740 + cos·0.0131 = 0.2634
+脚本输出 keyframe_points.csv: x_base = 4.3557, y_base = 0.2634
